@@ -4353,6 +4353,7 @@
 | [abdikariim-portfolio](https://github.com/Raazimtech/abdikariim-portfolio) | Raazimtech | 0 | 2026-12-18 |
 | [Abdikarim-portfolio](https://github.com/nabi12-sourc/Abdikarim-portfolio) | nabi12-sourc | 0 | 2026-12-11 |
 | [Abdillah-Abhi-Portfolio](https://github.com/Abhiprayaa29/Abdillah-Abhi-Portfolio) | Abhiprayaa29 | 0 | 2026-10-04 |
+| [Abdimaalik-Developer-portfolio-](https://github.com/albayaanonline/Abdimaalik-Developer-portfolio-) | albayaanonline | 0 | 2026-12-24 |
 | [Abdimaalik-Portfolio](https://github.com/albayaanonline/Abdimaalik-Portfolio) | albayaanonline | 0 | 2026-06-11 |
 | [Abdimalik-Portfolio](https://github.com/AbdiVibe/Abdimalik-Portfolio) | AbdiVibe | 1 | 2026-07-12 |
 | [abdiopp-portfolio](https://github.com/abdiopp/abdiopp-portfolio) | abdiopp | 0 | 2026-10-01 |
@@ -8196,6 +8197,7 @@
 | [AFCREATIVE-DESIGN-Portfolio](https://github.com/amudaoluwaferanmi-eng/AFCREATIVE-DESIGN-Portfolio) | amudaoluwaferanmi-eng | 0 | 2026-03-06 |
 | [afdal-portfolio.](https://github.com/afdal019/afdal-portfolio.) | afdal019 | 0 | 2026-10-21 |
 | [AfdelPortfolio](https://github.com/AfdelAboobacker/AfdelPortfolio) | AfdelAboobacker | 0 | 2026-09-14 |
+| [afdev-portfolio](https://github.com/Abd44ellah/afdev-portfolio) | Abd44ellah | 0 | 2026-12-24 |
 | [afe_portfolio](https://github.com/afeDayo/afe_portfolio) | afeDayo | 0 | 2026-04-29 |
 | [AFE-PORTFOLIO](https://github.com/felipedelosh/AFE-PORTFOLIO) | felipedelosh | 0 | 2026-04-12 |
 | [Afeef-Khan-Portfolio](https://github.com/feeferkeefer/Afeef-Khan-Portfolio) | feeferkeefer | 0 | 2026-09-04 |
@@ -9064,6 +9066,7 @@
 | [ahmed_hassan_portfolio](https://github.com/AhmedHassan199/ahmed_hassan_portfolio) | AhmedHassan199 | 0 | 2026-04-19 |
 | [ahmed_hossam_Portfolio](https://github.com/ahmed-hossaam/ahmed_hossam_Portfolio) | ahmed-hossaam | 0 | 2026-07-01 |
 | [Ahmed_Kadouma_portfolio](https://github.com/ahmedkadouma275-del/Ahmed_Kadouma_portfolio) | ahmedkadouma275-del | 0 | 2026-07-19 |
+| [Ahmed_Maher_Portfolio](https://github.com/coachahmedmaher-hub/Ahmed_Maher_Portfolio) | coachahmedmaher-hub | 0 | 2026-12-24 |
 | [Ahmed_Mubarak-Portfolio](https://github.com/AhmedMubarak-eng1/Ahmed_Mubarak-Portfolio) | AhmedMubarak-eng1 | 0 | 2026-03-22 |
 | [ahmed_nasef_portfolio](https://github.com/mohamed3lnagarr/ahmed_nasef_portfolio) | mohamed3lnagarr | 0 | 2026-05-10 |
 | [Ahmed_Osama_Portfolio](https://github.com/graduationproject2024/Ahmed_Osama_Portfolio) | graduationproject2024 | 0 | 2026-11-14 |
@@ -12033,6 +12036,7 @@
 | [ajin-studio-portfolio](https://github.com/AjinCodeHub/ajin-studio-portfolio) | AjinCodeHub | 0 | 2026-12-11 |
 | [ajinas-portfolio](https://github.com/ajnas638-hub/ajinas-portfolio) | ajnas638-hub | 0 | 2026-11-23 |
 | [ajinder-portfolio](https://github.com/pkaur1130/ajinder-portfolio) | pkaur1130 | 0 | 2026-08-14 |
+| [ajingopi-portfolio](https://github.com/ajingopi/ajingopi-portfolio) | ajingopi | 0 | 2026-12-24 |
 | [ajinkya_aher_portfolio](https://github.com/ajinkya446/ajinkya_aher_portfolio) | ajinkya446 | 0 | 2026-08-11 |
 | [Ajinkya_Tambe_Portfolio](https://github.com/ajinkyatambe8683/Ajinkya_Tambe_Portfolio) | ajinkyatambe8683 | 0 | 2026-08-17 |
 | [ajinkya-bagade-portfolio](https://github.com/ajinkyabagde53-stack/ajinkya-bagade-portfolio) | ajinkyabagde53-stack | 0 | 2026-06-26 |
@@ -12695,6 +12699,7 @@
 | [AKP_Portfolio](https://github.com/abhishekmishra28/AKP_Portfolio) | abhishekmishra28 | 0 | 2026-03-01 |
 | [akp_portfolio](https://github.com/artem7498/akp_portfolio) | artem7498 | 0 | 2026-03-02 |
 | [akp-portfolio](https://github.com/paridaashishkumar3-ops/akp-portfolio) | paridaashishkumar3-ops | 0 | 2026-09-12 |
+| [akpa-collins-portfolio](https://github.com/Collins1801/akpa-collins-portfolio) | Collins1801 | 0 | 2026-12-24 |
 | [akpaa-portfolio](https://github.com/fridaychukwu/akpaa-portfolio) | fridaychukwu | 0 | 2026-06-30 |
 | [Akpan_Edna_301919924_advanced-database-portfolio](https://github.com/EdnaE/Akpan_Edna_301919924_advanced-database-portfolio) | EdnaE | 0 | 2026-11-15 |
 | [Akpojaro-Dean-Enukpere-Portfolio](https://github.com/vixualgod/Akpojaro-Dean-Enukpere-Portfolio) | vixualgod | 0 | 2026-07-13 |
@@ -13539,6 +13544,7 @@
 | [alekya-kowta-portfolio](https://github.com/AlekyaKowta/alekya-kowta-portfolio) | AlekyaKowta | 0 | 2026-03-09 |
 | [Alekya-UI-UX-portfolio](https://github.com/talasilaalekhya01-dotcom/Alekya-UI-UX-portfolio) | talasilaalekhya01-dotcom | 0 | 2026-09-22 |
 | [Aleligni-portfolio](https://github.com/man22418/Aleligni-portfolio) | man22418 | 0 | 2026-11-04 |
+| [Alem-Begunic-Portfolio](https://github.com/alem43/Alem-Begunic-Portfolio) | alem43 | 0 | 2026-12-24 |
 | [Alem-Portfolio](https://github.com/Alexpuller/Alem-Portfolio) | Alexpuller | 0 | 2026-09-06 |
 | [alemas-portfolio](https://github.com/memmy28/alemas-portfolio) | memmy28 | 0 | 2026-12-21 |
 | [alembic-portfolio](https://github.com/vladislavp125/alembic-portfolio) | vladislavp125 | 0 | 2026-03-13 |
@@ -13864,6 +13870,7 @@
 | [Alexine-s_portfolio](https://github.com/mannyuy-vans/Alexine-s_portfolio) | mannyuy-vans | 0 | 2026-07-29 |
 | [alexintheloop-portfolio](https://github.com/alexgg278/alexintheloop-portfolio) | alexgg278 | 0 | 2026-12-06 |
 | [alexion-studios-portfolio](https://github.com/Real-devalex/alexion-studios-portfolio) | Real-devalex | 0 | 2026-08-25 |
+| [alexios-portfolio](https://github.com/douphealth/alexios-portfolio) | douphealth | 0 | 2026-12-24 |
 | [alexis_demarcq_portfolio](https://github.com/Saint-Patic/alexis_demarcq_portfolio) | Saint-Patic | 0 | 2026-03-31 |
 | [Alexis_Digital_Portfolio](https://github.com/lext88/Alexis_Digital_Portfolio) | lext88 | 0 | 2026-05-28 |
 | [Alexis_Giraud_Portfolio](https://github.com/Gir-Ale/Alexis_Giraud_Portfolio) | Gir-Ale | 0 | 2026-09-20 |
@@ -17158,6 +17165,7 @@
 | [anchalbadhwar13.github.io-portfolio](https://github.com/anchalbadhwar13/anchalbadhwar13.github.io-portfolio) | anchalbadhwar13 | 0 | 2026-05-05 |
 | [AnchalTheSeeker_portfolio](https://github.com/AnchalTheSeeker/AnchalTheSeeker_portfolio) | AnchalTheSeeker | 0 | 2026-07-02 |
 | [anchana_portfolio](https://github.com/Midhunprathapc/anchana_portfolio) | Midhunprathapc | 0 | 2026-06-05 |
+| [anchikm-portfolio](https://github.com/AnchikM/anchikm-portfolio) | AnchikM | 0 | 2026-12-24 |
 | [anchit-portfolio](https://github.com/anchitshahare/anchit-portfolio) | anchitshahare | 0 | 2026-11-11 |
 | [Anchit-s-Portfolio](https://github.com/anchitpal/Anchit-s-Portfolio) | anchitpal | 0 | 2026-04-07 |
 | [Anchit-Work-Portfolio](https://github.com/anchittandon-create/Anchit-Work-Portfolio) | anchittandon-create | 0 | 2026-05-17 |
@@ -20061,6 +20069,7 @@
 | [Apex_portfolio](https://github.com/ApexLanding/Apex_portfolio) | ApexLanding | 0 | 2026-09-19 |
 | [Apex_Portfolio-Task4](https://github.com/Aryansarkar2005/Apex_Portfolio-Task4) | Aryansarkar2005 | 1 | 2026-06-29 |
 | [apex-agentic-portfolio-hub](https://github.com/lewiswillbj4496/apex-agentic-portfolio-hub) | lewiswillbj4496 | 8 | 2026-07-24 |
+| [apex-claims-qa-portfolio](https://github.com/dany-002/apex-claims-qa-portfolio) | dany-002 | 1 | 2026-12-24 |
 | [Apex-Cybersecurity-Portfolio](https://github.com/Ibex240/Apex-Cybersecurity-Portfolio) | Ibex240 | 0 | 2026-08-18 |
 | [apex-designs-portfolio](https://github.com/Bagshaw000/apex-designs-portfolio) | Bagshaw000 | 0 | 2026-09-08 |
 | [apex-developer-portfolio](https://github.com/jefferydayana/apex-developer-portfolio) | jefferydayana | 0 | 2026-08-05 |
@@ -21706,6 +21715,7 @@
 | [ARMAN-PORTFOLIO](https://github.com/Arman-hossain9/ARMAN-PORTFOLIO) | Arman-hossain9 | 0 | 2026-05-01 |
 | [Arman-Portfolio](https://github.com/arman080325/Arman-Portfolio) | arman080325 | 0 | 2026-05-03 |
 | [Arman-portfolio](https://github.com/ArmanAnsari8426/Arman-portfolio) | ArmanAnsari8426 | 0 | 2026-06-01 |
+| [arman-portfolio-site-ui-ux-designer](https://github.com/SyedAliShah123/arman-portfolio-site-ui-ux-designer) | SyedAliShah123 | 0 | 2026-12-24 |
 | [arman-portfolio-template](https://github.com/fardm/arman-portfolio-template) | fardm | 0 | 2026-08-09 |
 | [arman-qa-portfolio](https://github.com/arman43321-ai/arman-qa-portfolio) | arman43321-ai | 0 | 2026-08-08 |
 | [arman-r-bhardwaj-portfolio](https://github.com/armanrbhardwaj-lab/arman-r-bhardwaj-portfolio) | armanrbhardwaj-lab | 0 | 2026-08-08 |
@@ -22199,6 +22209,7 @@
 | [art-portfolio-hub](https://github.com/vickyh0/art-portfolio-hub) | vickyh0 | 0 | 2026-05-21 |
 | [Art-portfolio-main-](https://github.com/nurbegiy/Art-portfolio-main-) | nurbegiy | 0 | 2026-05-23 |
 | [art-portfolio-notion](https://github.com/anurak-tanyapalit/art-portfolio-notion) | anurak-tanyapalit | 0 | 2026-04-13 |
+| [art-portfolio-playground](https://github.com/mapoenisch/art-portfolio-playground) | mapoenisch | 0 | 2026-12-24 |
 | [Art-Portfolio-Qt](https://github.com/harrowingvengeance/Art-Portfolio-Qt) | harrowingvengeance | 0 | 2026-04-23 |
 | [art-portfolio-react](https://github.com/ducdamchi/art-portfolio-react) | ducdamchi | 0 | 2026-02-27 |
 | [art-portfolio-repin](https://github.com/allavworld/art-portfolio-repin) | allavworld | 0 | 2026-05-04 |
@@ -22341,6 +22352,7 @@
 | [artificial-intelligence-horizon.github.io](https://github.com/jyoti-ai-generalist-portfolio/artificial-intelligence-horizon.github.io) | jyoti-ai-generalist-portfolio | 0 | 2026-08-24 |
 | [Artificial-Intelligence-Learning-Portfolio](https://github.com/anwar79melb/Artificial-Intelligence-Learning-Portfolio) | anwar79melb | 0 | 2026-08-20 |
 | [Artificial-Intelligence-Portfolio](https://github.com/RushikeshNaikRepo/Artificial-Intelligence-Portfolio) | RushikeshNaikRepo | 0 | 2026-03-06 |
+| [artificial-intelligence-portfolio](https://github.com/abdulennin/artificial-intelligence-portfolio) | abdulennin | 0 | 2026-12-24 |
 | [Artificial-Intelligence-Portfolio-](https://github.com/CinthyLu/Artificial-Intelligence-Portfolio-) | CinthyLu | 0 | 2026-04-06 |
 | [Artificial-Intelligence-Teaching-Portfolio](https://github.com/hannahfathi99/Artificial-Intelligence-Teaching-Portfolio) | hannahfathi99 | 0 | 2026-07-01 |
 | [Artificial-Intelligence-Visualization-ITAI1378-Portfolio](https://github.com/Luizpaludo/Artificial-Intelligence-Visualization-ITAI1378-Portfolio) | Luizpaludo | 0 | 2026-08-02 |
@@ -22716,6 +22728,7 @@
 | [aryabhushan-portfolio](https://github.com/aamarshgupta81-prog/aryabhushan-portfolio) | aamarshgupta81-prog | 0 | 2026-06-16 |
 | [aryabi_portfolio_website](https://github.com/Aryabi-5002/aryabi_portfolio_website) | Aryabi-5002 | 0 | 2026-07-30 |
 | [AryahPORTFOLIO](https://github.com/aracles03/AryahPORTFOLIO) | aracles03 | 0 | 2026-11-10 |
+| [aryak-software-portfolio.github.io](https://github.com/aryak-software-portfolio/aryak-software-portfolio.github.io) | aryak-software-portfolio | 0 | 2026-12-24 |
 | [aryakamat-portfolio.github.io](https://github.com/aryakamat-portfolio/aryakamat-portfolio.github.io) | aryakamat-portfolio | 0 | 2026-11-28 |
 | [AryaLolusare2712-FinPilot-AI_Portfolio_Tracker](https://github.com/AryaLolusare2712/AryaLolusare2712-FinPilot-AI_Portfolio_Tracker) | AryaLolusare2712 | 0 | 2026-05-17 |
 | [aryam-portfolio](https://github.com/ProAryam-X100/aryam-portfolio) | ProAryam-X100 | 0 | 2026-03-24 |
@@ -22984,6 +22997,7 @@
 | [Asandile-Portfolio](https://github.com/asandile18/Asandile-Portfolio) | asandile18 | 0 | 2026-03-30 |
 | [asaniyan-portfolio](https://github.com/ASANIYAN/asaniyan-portfolio) | ASANIYAN | 0 | 2026-07-02 |
 | [asanka-ekanayaka-portfolio-web-site](https://github.com/asankaekanayaka/asanka-ekanayaka-portfolio-web-site) | asankaekanayaka | 0 | 2026-07-30 |
+| [Asante_Portfolio](https://github.com/kdotwashere/Asante_Portfolio) | kdotwashere | 0 | 2026-12-24 |
 | [asap-portfolio](https://github.com/asapconet/asap-portfolio) | asapconet | 0 | 2026-09-18 |
 | [asaph-portfolio](https://github.com/kanyamakaye/asaph-portfolio) | kanyamakaye | 0 | 2026-10-30 |
 | [asardeen-portfolio](https://github.com/AzeesAsardeen/asardeen-portfolio) | AzeesAsardeen | 1 | 2026-05-16 |
@@ -23129,6 +23143,7 @@
 | [Asha-SM-Portfolio](https://github.com/gitpush6-coder/Asha-SM-Portfolio) | gitpush6-coder | 0 | 2026-12-22 |
 | [ashaanPortfolio](https://github.com/ashaanmushtaq/ashaanPortfolio) | ashaanmushtaq | 0 | 2026-08-08 |
 | [ashab-portfolio](https://github.com/AmeerTmsy/ashab-portfolio) | AmeerTmsy | 0 | 2026-07-25 |
+| [ashabh-portfolio](https://github.com/Ashabh7/ashabh-portfolio) | Ashabh7 | 0 | 2026-12-24 |
 | [AshadPortfolio](https://github.com/ashad1010/AshadPortfolio) | ashad1010 | 0 | 2026-09-17 |
 | [ashadul-portfolio](https://github.com/Samiul07/ashadul-portfolio) | Samiul07 | 0 | 2026-08-09 |
 | [ashaduzzaman-portfolio](https://github.com/mukul531410/ashaduzzaman-portfolio) | mukul531410 | 0 | 2026-09-13 |
@@ -25079,6 +25094,7 @@
 | [audymakore-portfolio](https://github.com/Audimmk/audymakore-portfolio) | Audimmk | 0 | 2026-11-05 |
 | [AudzPortfolio](https://github.com/AudzziezieKowa/AudzPortfolio) | AudzziezieKowa | 0 | 2026-04-24 |
 | [auer_portfolio](https://github.com/MeckiAuer/auer_portfolio) | MeckiAuer | 0 | 2026-07-09 |
+| [auftrag-suite-portfolio](https://github.com/dincavlad90-ui/auftrag-suite-portfolio) | dincavlad90-ui | 0 | 2026-12-24 |
 | [Aug23_Session-TWT-_Portfolio](https://github.com/banita28/Aug23_Session-TWT-_Portfolio) | banita28 | 0 | 2026-08-23 |
 | [augt-portfolio](https://github.com/Arjunvinod94/augt-portfolio) | Arjunvinod94 | 0 | 2026-03-21 |
 | [August-cohort--building-Ultimate-portfolio](https://github.com/Nevil123-cloud/August-cohort--building-Ultimate-portfolio) | Nevil123-cloud | 1 | 2026-05-28 |
@@ -26771,6 +26787,7 @@
 | [ays-intervention-app-portfolio](https://github.com/UMIAI/ays-intervention-app-portfolio) | UMIAI | 0 | 2026-04-07 |
 | [ays-ux-portfolio](https://github.com/Kofi-Yeboah/ays-ux-portfolio) | Kofi-Yeboah | 0 | 2026-04-06 |
 | [aysan-rahimi-portfolio](https://github.com/aysanrah/aysan-rahimi-portfolio) | aysanrah | 0 | 2026-08-01 |
+| [aysapat-portfolio](https://github.com/krishnajoshi001/aysapat-portfolio) | krishnajoshi001 | 0 | 2026-12-24 |
 | [aysar-portfolio](https://github.com/Dalga02/aysar-portfolio) | Dalga02 | 0 | 2026-07-15 |
 | [ayse-sule-ekiz-portfolio](https://github.com/aysesule2405/ayse-sule-ekiz-portfolio) | aysesule2405 | 0 | 2026-05-16 |
 | [aysen-portfolio](https://github.com/pisisik/aysen-portfolio) | pisisik | 0 | 2026-03-08 |
@@ -27877,6 +27894,7 @@
 | [baeksieun-portfolio](https://github.com/tsi060712-tenten/baeksieun-portfolio) | tsi060712-tenten | 0 | 2026-11-07 |
 | [baeminseo_portfolio](https://github.com/baeminseo321-creator/baeminseo_portfolio) | baeminseo321-creator | 0 | 2026-12-15 |
 | [baena-portfolio](https://github.com/1PcodeP1/baena-portfolio) | 1PcodeP1 | 0 | 2026-10-03 |
+| [BaePortfolio](https://github.com/bbae0312/BaePortfolio) | bbae0312 | 0 | 2026-12-24 |
 | [baerchen-portfolio](https://github.com/baerchen-dev/baerchen-portfolio) | baerchen-dev | 0 | 2026-10-17 |
 | [baexsd-portfolio](https://github.com/Baexsd/baexsd-portfolio) | Baexsd | 0 | 2026-08-10 |
 | [baeyo-m365-admin-portfolio](https://github.com/valeryau/baeyo-m365-admin-portfolio) | valeryau | 0 | 2026-10-19 |
@@ -28472,6 +28490,7 @@
 | [bar-portfolio-site](https://github.com/BarBenjamin/bar-portfolio-site) | BarBenjamin | 0 | 2026-12-20 |
 | [Bara-Data-Analysis-Portfolio](https://github.com/axebra12/Bara-Data-Analysis-Portfolio) | axebra12 | 0 | 2026-07-19 |
 | [bara-portfolio](https://github.com/Bara-sh/bara-portfolio) | Bara-sh | 0 | 2026-05-18 |
+| [baraa-abualrub-portfolio](https://github.com/BaraaAbuAlrob/baraa-abualrub-portfolio) | BaraaAbuAlrob | 0 | 2026-12-24 |
 | [baraa-portfolio](https://github.com/Baraa7b7/baraa-portfolio) | Baraa7b7 | 0 | 2026-07-02 |
 | [Baraa-Portfolio](https://github.com/Barah-it/Baraa-Portfolio) | Barah-it | 0 | 2026-07-19 |
 | [Baraa-s-portfolio](https://github.com/baraamoh18/Baraa-s-portfolio) | baraamoh18 | 1 | 2026-08-07 |
@@ -32497,6 +32516,7 @@
 | [Bowale-Olufiade-Portfolio](https://github.com/bowale-olufiade/Bowale-Olufiade-Portfolio) | bowale-olufiade | 0 | 2026-09-01 |
 | [bowen-portfolio](https://github.com/Bowen831a/bowen-portfolio) | Bowen831a | 0 | 2026-07-08 |
 | [Bowen-Zheng-Portfolio](https://github.com/bowen-xz/Bowen-Zheng-Portfolio) | bowen-xz | 0 | 2026-08-09 |
+| [bowwow-portfolio](https://github.com/bowwowxx/bowwow-portfolio) | bowwowxx | 0 | 2026-12-24 |
 | [BOX-PORTFOLIO](https://github.com/Jomirumasters/BOX-PORTFOLIO) | Jomirumasters | 0 | 2026-03-04 |
 | [box-studio-portfolio](https://github.com/asoatahammed850-hue/box-studio-portfolio) | asoatahammed850-hue | 0 | 2026-07-11 |
 | [boxesmedia360-portfolio](https://github.com/calvin316byBoxesMedia360/boxesmedia360-portfolio) | calvin316byBoxesMedia360 | 0 | 2026-10-07 |
@@ -32832,6 +32852,7 @@
 | [Brenda-dev-portfolio](https://github.com/brendinha-dev/Brenda-dev-portfolio) | brendinha-dev | 0 | 2026-08-17 |
 | [brenda-portfolio](https://github.com/Brendad25/brenda-portfolio) | Brendad25 | 0 | 2026-08-28 |
 | [Brenda-portfolio-](https://github.com/Brenna133/Brenda-portfolio-) | Brenna133 | 0 | 2026-10-29 |
+| [Brenda-s-Portfolio-site](https://github.com/kimura-khamali/Brenda-s-Portfolio-site) | kimura-khamali | 0 | 2026-12-24 |
 | [brenda-santos-web-portfolio](https://github.com/geonaweb/brenda-santos-web-portfolio) | geonaweb | 0 | 2026-08-18 |
 | [brendah-portfolio](https://github.com/Namurema/brendah-portfolio) | Namurema | 0 | 2026-03-04 |
 | [brendalinck-portfolio](https://github.com/belze-bre/brendalinck-portfolio) | belze-bre | 0 | 2026-11-09 |
@@ -37795,6 +37816,7 @@
 | [chri-portfolio](https://github.com/D4rknezSl1me/chri-portfolio) | D4rknezSl1me | 0 | 2026-07-03 |
 | [chrids-portfolio](https://github.com/ChridsBop/chrids-portfolio) | ChridsBop | 0 | 2026-03-11 |
 | [chrimsta-portfolio](https://github.com/chrimsta/chrimsta-portfolio) | chrimsta | 0 | 2026-12-09 |
+| [Chris_Bacon_Portfolio](https://github.com/cbacondata/Chris_Bacon_Portfolio) | cbacondata | 0 | 2026-12-24 |
 | [chris_euloge_portfolio](https://github.com/cempoussa-gif/chris_euloge_portfolio) | cempoussa-gif | 0 | 2026-04-02 |
 | [Chris_Jones_Portfolio_2026](https://github.com/joneschr-cyber/Chris_Jones_Portfolio_2026) | joneschr-cyber | 0 | 2026-03-01 |
 | [chris_kendrick_portfolio](https://github.com/christopher-kendrick/chris_kendrick_portfolio) | christopher-kendrick | 0 | 2026-08-18 |
@@ -39806,6 +39828,7 @@
 | [code13-portfolio](https://github.com/dryu13/code13-portfolio) | dryu13 | 0 | 2026-04-29 |
 | [code23-portfolio](https://github.com/king232001/code23-portfolio) | king232001 | 0 | 2026-08-22 |
 | [codeacademy-proj-webapp-portfolio](https://github.com/venkataratnamb20/codeacademy-proj-webapp-portfolio) | venkataratnamb20 | 0 | 2026-03-13 |
+| [codeaibc-moiz12-personal-portfolio](https://github.com/FaizAwan/codeaibc-moiz12-personal-portfolio) | FaizAwan | 0 | 2026-12-24 |
 | [codeaj-portfolio](https://github.com/codeaj001/codeaj-portfolio) | codeaj001 | 0 | 2026-09-18 |
 | [CodeAlpa_Portfolio](https://github.com/santhoshkumars0730-sudo/CodeAlpa_Portfolio) | santhoshkumars0730-sudo | 0 | 2026-08-08 |
 | [CodeAlpha____Portfolio-Site](https://github.com/SoumiBandyopadhyay/CodeAlpha____Portfolio-Site) | SoumiBandyopadhyay | 0 | 2026-05-31 |
@@ -43860,6 +43883,7 @@
 | [cv_portfolio](https://github.com/JonasLarsson78/cv_portfolio) | JonasLarsson78 | 0 | 2026-03-04 |
 | [Cv_PortFolio](https://github.com/Gioixxx/Cv_PortFolio) | Gioixxx | 1 | 2026-04-19 |
 | [CV_PORTFOLIO](https://github.com/gubgoncalves/CV_PORTFOLIO) | gubgoncalves | 0 | 2026-05-27 |
+| [CV_PortfolIo](https://github.com/SaraAdel225/CV_PortfolIo) | SaraAdel225 | 0 | 2026-12-24 |
 | [cv_portfolio_eng](https://github.com/ElenaValtierra/cv_portfolio_eng) | ElenaValtierra | 0 | 2026-03-06 |
 | [Cv_portfolio_informatico_2026](https://github.com/oyucpu/Cv_portfolio_informatico_2026) | oyucpu | 0 | 2026-04-24 |
 | [CV_portfolio_Johanna_Stripe](https://github.com/johanna-stripe/CV_portfolio_Johanna_Stripe) | johanna-stripe | 0 | 2026-07-19 |
@@ -45827,6 +45851,7 @@
 | [Danyal_Portfolio](https://github.com/DevDanyal/Danyal_Portfolio) | DevDanyal | 0 | 2026-05-14 |
 | [danyal_portfolio](https://github.com/scientistdanyal/danyal_portfolio) | scientistdanyal | 0 | 2026-07-28 |
 | [danyal_portfolio_website](https://github.com/DanyalSarwar325/danyal_portfolio_website) | DanyalSarwar325 | 0 | 2026-08-23 |
+| [danyal-khan-portfolio](https://github.com/danyakhan773325-design/danyal-khan-portfolio) | danyakhan773325-design | 0 | 2026-12-24 |
 | [Danyal-Portfolio](https://github.com/danyalkhan034787-png/Danyal-Portfolio) | danyalkhan034787-png | 0 | 2026-04-18 |
 | [Danyal-portfolio](https://github.com/Danyal-Asghar/Danyal-portfolio) | Danyal-Asghar | 0 | 2026-05-12 |
 | [danyal-portfolio](https://github.com/DanyalShahril/danyal-portfolio) | DanyalShahril | 0 | 2026-06-28 |
@@ -45971,6 +45996,7 @@
 | [dark-purple-portfolio](https://github.com/zoerlyx/dark-purple-portfolio) | zoerlyx | 0 | 2026-09-11 |
 | [dark-purple-yellow-theme-portfolio](https://github.com/kingfetson/dark-purple-yellow-theme-portfolio) | kingfetson | 0 | 2026-04-04 |
 | [dark-samurai-portfolio](https://github.com/Tusharx1143/dark-samurai-portfolio) | Tusharx1143 | 0 | 2026-03-30 |
+| [dark-souls-portfolio](https://github.com/djaan-tech/dark-souls-portfolio) | djaan-tech | 0 | 2026-12-24 |
 | [dark-star-literary-agency](https://github.com/dev-in-portfolio/dark-star-literary-agency) | dev-in-portfolio | 0 | 2026-05-24 |
 | [dark-technologist-portfolio](https://github.com/doinkadoink/dark-technologist-portfolio) | doinkadoink | 0 | 2026-04-30 |
 | [Dark-theme-portfolio](https://github.com/Code-Domain/Dark-theme-portfolio) | Code-Domain | 0 | 2026-04-16 |
@@ -49026,6 +49052,7 @@
 | [dennisjooo-portfolio](https://github.com/dennisjooo/dennisjooo-portfolio) | dennisjooo | 0 | 2026-03-03 |
 | [DennisPortfolio](https://github.com/alminazadennis/DennisPortfolio) | alminazadennis | 0 | 2026-04-06 |
 | [dennisri-portfolio](https://github.com/denni-03/dennisri-portfolio) | denni-03 | 0 | 2026-11-17 |
+| [dennixd-portfolio](https://github.com/DenniXDReal/dennixd-portfolio) | DenniXDReal | 0 | 2026-12-24 |
 | [dennizo-portfolio](https://github.com/csandrew/dennizo-portfolio) | csandrew | 0 | 2026-07-12 |
 | [Denns-React-Portfolio](https://github.com/Ekskie/Denns-React-Portfolio) | Ekskie | 0 | 2026-07-01 |
 | [Denny_Hulten_Portfolio](https://github.com/dennytwist/Denny_Hulten_Portfolio) | dennytwist | 0 | 2026-02-27 |
@@ -52525,6 +52552,7 @@
 | [dimakatso-portfolio](https://github.com/Dimakyi/dimakatso-portfolio) | Dimakyi | 0 | 2026-10-15 |
 | [DimaLabPortfolio](https://github.com/LomakoDima/DimaLabPortfolio) | LomakoDima | 0 | 2026-10-08 |
 | [DimaMogilevichPortfolio](https://github.com/DimaMogilevich/DimaMogilevichPortfolio) | DimaMogilevich | 0 | 2026-10-25 |
+| [DimaNaeem-Portfolio](https://github.com/DimaNaeem/DimaNaeem-Portfolio) | DimaNaeem | 0 | 2026-12-24 |
 | [Dimario-Wray-Portfolio-Website-](https://github.com/wraya2152-del/Dimario-Wray-Portfolio-Website-) | wraya2152-del | 0 | 2026-10-28 |
 | [dimas-portfolio](https://github.com/produktifdimas01-spec/dimas-portfolio) | produktifdimas01-spec | 0 | 2026-03-01 |
 | [Dimasacat_NathanaelKean_Portfolio](https://github.com/NathanaelKeanDimasacat/Dimasacat_NathanaelKean_Portfolio) | NathanaelKeanDimasacat | 0 | 2026-05-17 |
@@ -53817,6 +53845,7 @@
 | [Domain-Portfolio-Pages](https://github.com/ABTdomain/Domain-Portfolio-Pages) | ABTdomain | 3 | 2026-03-17 |
 | [domainPortfolio](https://github.com/creamy-chicken/domainPortfolio) | creamy-chicken | 0 | 2026-08-03 |
 | [domains-portfolio](https://github.com/fabukraim/domains-portfolio) | fabukraim | 0 | 2026-03-19 |
+| [domany-clivens_portfolio](https://github.com/domanyclivens26-pixel/domany-clivens_portfolio) | domanyclivens26-pixel | 0 | 2026-12-24 |
 | [dombroski-wdd331-portfolio](https://github.com/alexanderdombroski/dombroski-wdd331-portfolio) | alexanderdombroski | 0 | 2026-03-07 |
 | [domdesign-portfolio](https://github.com/digichikmon/domdesign-portfolio) | digichikmon | 0 | 2026-05-26 |
 | [domdomsky-portfolio](https://github.com/domdom12345/domdomsky-portfolio) | domdom12345 | 0 | 2026-10-20 |
@@ -58376,6 +58405,7 @@
 | [Emma-Gruver-Marketing-Events-Portfolio](https://github.com/emmagruver/Emma-Gruver-Marketing-Events-Portfolio) | emmagruver | 0 | 2026-04-14 |
 | [emma-hoff-portfolio](https://github.com/emmahoff/emma-hoff-portfolio) | emmahoff | 0 | 2026-07-21 |
 | [Emma-Kilbride-Portfolio](https://github.com/emmahkilbride/Emma-Kilbride-Portfolio) | emmahkilbride | 0 | 2026-04-17 |
+| [emma-li-portfolio](https://github.com/26emmal/emma-li-portfolio) | 26emmal | 0 | 2026-12-24 |
 | [Emma-Madden-Portfolio](https://github.com/emmamadden21/Emma-Madden-Portfolio) | emmamadden21 | 0 | 2026-10-23 |
 | [emma-mcgeath-portfolio](https://github.com/mcgeathemma-spec/emma-mcgeath-portfolio) | mcgeathemma-spec | 0 | 2026-12-18 |
 | [emma-pang-portfolio-v2](https://github.com/emmapang22/emma-pang-portfolio-v2) | emmapang22 | 0 | 2026-07-14 |
@@ -60056,6 +60086,7 @@
 | [EslamDawoodPortfolio](https://github.com/EslamDawood017/EslamDawoodPortfolio) | EslamDawood017 | 0 | 2026-04-15 |
 | [EslamDrder.Portfolio](https://github.com/EslamDrder/EslamDrder.Portfolio) | EslamDrder | 0 | 2026-04-19 |
 | [EslamElgohary-business-analyst-portfolio](https://github.com/elgoharyeslam09-lang/EslamElgohary-business-analyst-portfolio) | elgoharyeslam09-lang | 0 | 2026-07-10 |
+| [eslamnasr-portfolio.github.io](https://github.com/eslamnasr-portfolio/eslamnasr-portfolio.github.io) | eslamnasr-portfolio | 0 | 2026-12-24 |
 | [EslamPortfolio](https://github.com/eslammadhoun/EslamPortfolio) | eslammadhoun | 0 | 2026-06-25 |
 | [EslamZaki-Portfolio-](https://github.com/EslamZakii/EslamZaki-Portfolio-) | EslamZakii | 0 | 2026-11-28 |
 | [Eslavath-Nagaraju-portfolio](https://github.com/eslavathnagaraju35/Eslavath-Nagaraju-portfolio) | eslavathnagaraju35 | 0 | 2026-03-08 |
@@ -60631,6 +60662,7 @@
 | [ev-charging-operations-smart-energy](https://github.com/sagar-ai-portfolio/ev-charging-operations-smart-energy) | sagar-ai-portfolio | 0 | 2026-12-14 |
 | [ev-charging-station-simulation](https://github.com/kevinheo-portfolio/ev-charging-station-simulation) | kevinheo-portfolio | 0 | 2026-05-03 |
 | [EV-Control-Portfolio](https://github.com/wangguangbo11/EV-Control-Portfolio) | wangguangbo11 | 0 | 2026-03-02 |
+| [ev-inspection-portfolio-robustness](https://github.com/shaikhamalkawi-ux/ev-inspection-portfolio-robustness) | shaikhamalkawi-ux | 0 | 2026-12-24 |
 | [EV-MATLAB-Portfolio](https://github.com/tuphan-maji/EV-MATLAB-Portfolio) | tuphan-maji | 0 | 2026-06-30 |
 | [ev-portfolio](https://github.com/EugenVolosciuc/ev-portfolio) | EugenVolosciuc | 0 | 2026-05-26 |
 | [ev-smartcharge-ba-portfolio](https://github.com/sudenurbakir/ev-smartcharge-ba-portfolio) | sudenurbakir | 0 | 2026-09-30 |
@@ -61746,6 +61778,7 @@
 | [Faide-portfolio](https://github.com/AdedijiKindness/Faide-portfolio) | AdedijiKindness | 0 | 2026-10-21 |
 | [faiez-portfolio](https://github.com/mohdfaiez2004-max/faiez-portfolio) | mohdfaiez2004-max | 0 | 2026-08-13 |
 | [faife-portfolio](https://github.com/FaifeAntonio5/faife-portfolio) | FaifeAntonio5 | 0 | 2026-11-13 |
+| [faigy-portfolio](https://github.com/Faigy-Rosenfeld/faigy-portfolio) | Faigy-Rosenfeld | 0 | 2026-12-24 |
 | [faihars_portfolio-](https://github.com/biniqbalfaihars-ship-it/faihars_portfolio-) | biniqbalfaihars-ship-it | 0 | 2026-08-22 |
 | [faij-portfolio](https://github.com/mohdfaij007/faij-portfolio) | mohdfaij007 | 0 | 2026-03-17 |
 | [faijan-portfolio](https://github.com/Mdfaijan2003/faijan-portfolio) | Mdfaijan2003 | 1 | 2026-03-08 |
@@ -62692,6 +62725,7 @@
 | [FatimaMansoorPortfolio](https://github.com/FatimaMansoorAhmed/FatimaMansoorPortfolio) | FatimaMansoorAhmed | 0 | 2026-07-30 |
 | [FatimaPortfolio](https://github.com/Fatima-art12/FatimaPortfolio) | Fatima-art12 | 0 | 2026-09-28 |
 | [FatimaRiaz-Portfolio](https://github.com/fatimaRiaz531/FatimaRiaz-Portfolio) | fatimaRiaz531 | 0 | 2026-04-05 |
+| [fatimas-portfolio-03](https://github.com/omaima112/fatimas-portfolio-03) | omaima112 | 0 | 2026-12-24 |
 | [FatimaSajid_Portfolio](https://github.com/Fatima-100/FatimaSajid_Portfolio) | Fatima-100 | 0 | 2026-09-13 |
 | [FatimasPortfolio](https://github.com/F9timA/FatimasPortfolio) | F9timA | 0 | 2026-03-02 |
 | [FatimaTehseen_Portfolio](https://github.com/Fatima-Tehseen/FatimaTehseen_Portfolio) | Fatima-Tehseen | 0 | 2026-04-29 |
@@ -62971,6 +63005,7 @@
 | [FD-Portfolio](https://github.com/MelekhYomi/FD-Portfolio) | MelekhYomi | 0 | 2026-07-19 |
 | [FD-Portfolio-Manager](https://github.com/deepthigopalapuram/FD-Portfolio-Manager) | deepthigopalapuram | 0 | 2026-09-24 |
 | [fda2_portfolio_app](https://github.com/AaronDGarcia/fda2_portfolio_app) | AaronDGarcia | 0 | 2026-04-14 |
+| [fdai-portfolio](https://github.com/marmigrace/fdai-portfolio) | marmigrace | 0 | 2026-12-24 |
 | [fdap-portfolio](https://github.com/rpfe26/fdap-portfolio) | rpfe26 | 0 | 2026-03-14 |
 | [fdd-portfolio](https://github.com/Mariga-Rock/fdd-portfolio) | Mariga-Rock | 0 | 2026-07-06 |
 | [fde-agent-portfolio](https://github.com/kolajoseph87/fde-agent-portfolio) | kolajoseph87 | 0 | 2026-12-21 |
@@ -64796,6 +64831,7 @@
 | [flight-portfolio](https://github.com/osc4rb/flight-portfolio) | osc4rb | 0 | 2026-11-26 |
 | [flight-portfolio-release-with-3D-game](https://github.com/bhasan26/flight-portfolio-release-with-3D-game) | bhasan26 | 0 | 2026-06-29 |
 | [flight-risk-portfolio](https://github.com/Cliscia/flight-risk-portfolio) | Cliscia | 0 | 2026-07-12 |
+| [flight-test-engineering-portfolio](https://github.com/MehdiMadandar/flight-test-engineering-portfolio) | MehdiMadandar | 0 | 2026-12-24 |
 | [FlightDeck-My-Portfolio-](https://github.com/Salwa-Tech16124/FlightDeck-My-Portfolio-) | Salwa-Tech16124 | 1 | 2026-06-07 |
 | [flightline-portfolio](https://github.com/SupreetS2008/flightline-portfolio) | SupreetS2008 | 0 | 2026-12-20 |
 | [flightrebookingagent](https://github.com/mashraf-portfolio/flightrebookingagent) | mashraf-portfolio | 0 | 2026-06-22 |
@@ -66126,6 +66162,7 @@
 | [front-end-Portfolio](https://github.com/GidHub02/front-end-Portfolio) | GidHub02 | 0 | 2026-05-26 |
 | [Front-end-portfolio](https://github.com/Mushfik20/Front-end-portfolio) | Mushfik20 | 0 | 2026-09-10 |
 | [Front-end-Portfolio-](https://github.com/notavailable310/Front-end-Portfolio-) | notavailable310 | 0 | 2026-04-11 |
+| [Front-end-portfolio-](https://github.com/Chukwuemeka-u/Front-end-portfolio-) | Chukwuemeka-u | 0 | 2026-12-24 |
 | [front-end-portfolio-tindog](https://github.com/jobouri97/front-end-portfolio-tindog) | jobouri97 | 0 | 2026-06-06 |
 | [Front-End-Web-Developer-Portfolio-OS](https://github.com/Mo-metwally/Front-End-Web-Developer-Portfolio-OS) | Mo-metwally | 1 | 2026-10-14 |
 | [Front-End-Website-Portfolio](https://github.com/sarah-you/Front-End-Website-Portfolio) | sarah-you | 0 | 2026-10-05 |
@@ -69424,6 +69461,7 @@
 | [giselle-falcao-portfolio](https://github.com/giselleCouto/giselle-falcao-portfolio) | giselleCouto | 0 | 2026-06-23 |
 | [giselle-portfolio](https://github.com/gisellesmaeili/giselle-portfolio) | gisellesmaeili | 0 | 2026-08-01 |
 | [Giselleycc_Portfolio](https://github.com/GiselleYCC/Giselleycc_Portfolio) | GiselleYCC | 0 | 2026-07-01 |
+| [gisoc-soc-analyst-portfolio](https://github.com/esthernatufe-tech/gisoc-soc-analyst-portfolio) | esthernatufe-tech | 0 | 2026-12-24 |
 | [GIST-Portfolio](https://github.com/NKotwica/GIST-Portfolio) | NKotwica | 1 | 2026-11-13 |
 | [gisubizo-portfolio](https://github.com/ElionLegend/gisubizo-portfolio) | ElionLegend | 0 | 2026-12-21 |
 | [GIT_3D_Portfolio](https://github.com/Pradeep-B28/GIT_3D_Portfolio) | Pradeep-B28 | 0 | 2026-09-28 |
@@ -70453,6 +70491,7 @@
 | [gomolemo-portfolio](https://github.com/GomolemoC/gomolemo-portfolio) | GomolemoC | 0 | 2026-05-22 |
 | [gomti-portfolio](https://github.com/Yehmeg/gomti-portfolio) | Yehmeg | 0 | 2026-06-11 |
 | [gomycode-nextjs-portfolio-website](https://github.com/suzannegitonga/gomycode-nextjs-portfolio-website) | suzannegitonga | 0 | 2026-06-23 |
+| [gon-portfolio](https://github.com/poniemangon/gon-portfolio) | poniemangon | 0 | 2026-12-24 |
 | [Gona_AI_For_Business_Portfolio](https://github.com/shashi1112-qdos/Gona_AI_For_Business_Portfolio) | shashi1112-qdos | 0 | 2026-12-09 |
 | [goncalo_portfolio](https://github.com/gd-pereira/goncalo_portfolio) | gd-pereira | 0 | 2026-04-02 |
 | [Goncalo-Barradas-Portfolio](https://github.com/Goncalompb/Goncalo-Barradas-Portfolio) | Goncalompb | 0 | 2026-07-13 |
@@ -71354,6 +71393,7 @@
 | [Green-Retrofit-ROI-Analysis-for-Commercial-Portfolios](https://github.com/nwangwucajethan85-hue/Green-Retrofit-ROI-Analysis-for-Commercial-Portfolios) | nwangwucajethan85-hue | 0 | 2026-03-25 |
 | [green-tasty-qa-portfolio](https://github.com/OleNikitina/green-tasty-qa-portfolio) | OleNikitina | 0 | 2026-12-04 |
 | [Green-web-portfolio](https://github.com/omamakousar/Green-web-portfolio) | omamakousar | 0 | 2026-07-22 |
+| [Green5G-AI-Portfolio](https://github.com/faresfadly1/Green5G-AI-Portfolio) | faresfadly1 | 1 | 2026-12-24 |
 | [GreenAlpha_Portfolio_Otimizacao-financeira-e-Filtros-de-Carbono-ESG](https://github.com/Maria-apsguiar/GreenAlpha_Portfolio_Otimizacao-financeira-e-Filtros-de-Carbono-ESG) | Maria-apsguiar | 1 | 2026-10-19 |
 | [greencart-android-portfolio](https://github.com/Hansanie22/greencart-android-portfolio) | Hansanie22 | 0 | 2026-09-02 |
 | [greencat-portfolio](https://github.com/rheem0217-web/greencat-portfolio) | rheem0217-web | 0 | 2026-11-30 |
@@ -71409,6 +71449,7 @@
 | [greivinarce-portfolio](https://github.com/greivin-arce/greivinarce-portfolio) | greivin-arce | 0 | 2026-03-22 |
 | [greni-dev-portfolio](https://github.com/gre-ni/greni-dev-portfolio) | gre-ni | 0 | 2026-06-09 |
 | [greni-portfolio](https://github.com/gre-ni/greni-portfolio) | gre-ni | 0 | 2026-04-04 |
+| [grenv-portfolio](https://github.com/CoderGren/grenv-portfolio) | CoderGren | 0 | 2026-12-24 |
 | [greshan-portfolio](https://github.com/GreshanBovithanthrige/greshan-portfolio) | GreshanBovithanthrige | 0 | 2026-07-17 |
 | [grestless-portfolio](https://github.com/grestless/grestless-portfolio) | grestless | 0 | 2026-04-02 |
 | [greta_corporate_portfolio](https://github.com/gsmpopovic/greta_corporate_portfolio) | gsmpopovic | 0 | 2026-04-13 |
@@ -72328,6 +72369,7 @@
 | [h---portfolio](https://github.com/ochj106-coder/h---portfolio) | ochj106-coder | 0 | 2026-05-23 |
 | [h-adarsh-portfolio](https://github.com/h-adarsh/h-adarsh-portfolio) | h-adarsh | 0 | 2026-10-24 |
 | [H-Bilal-Portfolio](https://github.com/Hazrat-Bilal-1004/H-Bilal-Portfolio) | Hazrat-Bilal-1004 | 0 | 2026-07-09 |
+| [h-dev-portfolio](https://github.com/dev-himel-0o0/h-dev-portfolio) | dev-himel-0o0 | 0 | 2026-12-24 |
 | [H-EL-M-portfolio](https://github.com/yousofhatim77-dotcom/H-EL-M-portfolio) | yousofhatim77-dotcom | 0 | 2026-08-16 |
 | [H-H-ng-Portfolio](https://github.com/hhung07/H-H-ng-Portfolio) | hhung07 | 0 | 2026-06-07 |
 | [H-L-Stocktraders_Portfolio-Simulator](https://github.com/rishabhhurkat-coder/H-L-Stocktraders_Portfolio-Simulator) | rishabhhurkat-coder | 0 | 2026-03-19 |
@@ -73353,6 +73395,7 @@
 | [hanisha-portfolio](https://github.com/hani1301/hanisha-portfolio) | hani1301 | 0 | 2026-04-10 |
 | [Haniy.Portfolio](https://github.com/muhammedhaniyyy-creator/Haniy.Portfolio) | muhammedhaniyyy-creator | 0 | 2026-08-26 |
 | [haniya-portfolio](https://github.com/haniyaabdulgani27-hash/haniya-portfolio) | haniyaabdulgani27-hash | 0 | 2026-10-03 |
+| [hanji-and-hearth-portfolio](https://github.com/silkmini9012-bit/hanji-and-hearth-portfolio) | silkmini9012-bit | 0 | 2026-12-24 |
 | [hanjihun-portfolio](https://github.com/hanjihun-studio/hanjihun-portfolio) | hanjihun-studio | 0 | 2026-06-23 |
 | [hank-creative-portfolio](https://github.com/ImGladYouLikeIt2/hank-creative-portfolio) | ImGladYouLikeIt2 | 0 | 2026-06-13 |
 | [hank-portfolio](https://github.com/Hankjun/hank-portfolio) | Hankjun | 1 | 2026-10-10 |
@@ -73601,6 +73644,7 @@
 | [harbir-portfolio](https://github.com/HarbirSinghSandhu/harbir-portfolio) | HarbirSinghSandhu | 0 | 2026-05-02 |
 | [Harbor_Portfolio](https://github.com/Harbor-K/Harbor_Portfolio) | Harbor-K | 1 | 2026-11-07 |
 | [harbor-portfolio-dashboard](https://github.com/jehadshureh47-maker/harbor-portfolio-dashboard) | jehadshureh47-maker | 0 | 2026-10-23 |
+| [harbour-ibkr-portfolio](https://github.com/jussirantala/harbour-ibkr-portfolio) | jussirantala | 0 | 2026-12-24 |
 | [Hard-Coded-Portfolio](https://github.com/mfriaspr/Hard-Coded-Portfolio) | mfriaspr | 0 | 2026-08-27 |
 | [Hard-Coded-tailwindcss-Portfolio](https://github.com/phrey26/Hard-Coded-tailwindcss-Portfolio) | phrey26 | 0 | 2026-07-10 |
 | [hardee-portfolio](https://github.com/Hardeeh03/hardee-portfolio) | Hardeeh03 | 0 | 2026-03-21 |
@@ -77224,6 +77268,7 @@
 | [hooria-portfolio-frontend](https://github.com/sami-1999/hooria-portfolio-frontend) | sami-1999 | 0 | 2026-07-22 |
 | [hooria-portfolio-frontent](https://github.com/sami-1999/hooria-portfolio-frontent) | sami-1999 | 0 | 2026-05-02 |
 | [hoover-portfolio](https://github.com/thoovr/hoover-portfolio) | thoovr | 0 | 2026-04-24 |
+| [hope-bakker-portfolio](https://github.com/enchantedbytes/hope-bakker-portfolio) | enchantedbytes | 1 | 2026-12-24 |
 | [hope-bell-portfolio](https://github.com/hopebluebell/hope-bell-portfolio) | hopebluebell | 0 | 2026-11-14 |
 | [hope-carroll-portfolio](https://github.com/liseauxhc/hope-carroll-portfolio) | liseauxhc | 0 | 2026-05-22 |
 | [hope-enterprises-portfolio](https://github.com/rjdeveloper6/hope-enterprises-portfolio) | rjdeveloper6 | 0 | 2026-04-30 |
@@ -77388,6 +77433,7 @@
 | [houck-portfolio](https://github.com/james-cole2015/houck-portfolio) | james-cole2015 | 0 | 2026-05-22 |
 | [Houd_Portfolio](https://github.com/houdLaou/Houd_Portfolio) | houdLaou | 1 | 2026-10-10 |
 | [houda-portfolio](https://github.com/HoudA2001maskine/houda-portfolio) | HoudA2001maskine | 0 | 2026-05-20 |
+| [houda-s-portfolio-refresh](https://github.com/houda01-creator/houda-s-portfolio-refresh) | houda01-creator | 0 | 2026-12-24 |
 | [Houdini-Generalist-TD-Portfolio](https://github.com/AvssrVamsiLakshman/Houdini-Generalist-TD-Portfolio) | AvssrVamsiLakshman | 0 | 2026-06-24 |
 | [houeto-fabrice-portfolio](https://github.com/Thugs20/houeto-fabrice-portfolio) | Thugs20 | 0 | 2026-04-25 |
 | [HOUIDA_portfolio](https://github.com/houidatamer/HOUIDA_portfolio) | houidatamer | 0 | 2026-11-15 |
@@ -78058,6 +78104,7 @@
 | [html-portfolio-O](https://github.com/Okenwammesoma/html-portfolio-O) | Okenwammesoma | 0 | 2026-09-19 |
 | [html-portfolio-official](https://github.com/tellminyunaing/html-portfolio-official) | tellminyunaing | 0 | 2026-06-12 |
 | [html-portfolio-page](https://github.com/AlexTheDevIO/html-portfolio-page) | AlexTheDevIO | 0 | 2026-04-04 |
+| [html-portfolio-page-1](https://github.com/somtodavidchiebuka/html-portfolio-page-1) | somtodavidchiebuka | 0 | 2026-12-24 |
 | [html-portfolio-part-2](https://github.com/merko222/html-portfolio-part-2) | merko222 | 0 | 2026-08-05 |
 | [html-portfolio-pr](https://github.com/pranalirgit/html-portfolio-pr) | pranalirgit | 0 | 2026-06-11 |
 | [html-portfolio-practice](https://github.com/fathima-shifa-np/html-portfolio-practice) | fathima-shifa-np | 0 | 2026-03-09 |
@@ -78514,6 +78561,7 @@
 | [Huggler-portfolio](https://github.com/AlexHuggler/Huggler-portfolio) | AlexHuggler | 0 | 2026-05-07 |
 | [hugh-gu-portfolio](https://github.com/MXDXHugh/hugh-gu-portfolio) | MXDXHugh | 0 | 2026-05-02 |
 | [hugh-portfolio-3d](https://github.com/2990709874-ui/hugh-portfolio-3d) | 2990709874-ui | 0 | 2026-09-21 |
+| [hughj-portfolio](https://github.com/HughJohnston/hughj-portfolio) | HughJohnston | 0 | 2026-12-24 |
 | [hugmogu-portfolio](https://github.com/keic1023-png/hugmogu-portfolio) | keic1023-png | 0 | 2026-04-10 |
 | [Hugo_Haeyaert_Portfolio.github.io](https://github.com/moulgo/Hugo_Haeyaert_Portfolio.github.io) | moulgo | 0 | 2026-03-31 |
 | [hugo_portfolio](https://github.com/vikisses/hugo_portfolio) | vikisses | 0 | 2026-02-28 |
@@ -79821,6 +79869,7 @@
 | [IfePortfolio](https://github.com/Digital-Ninja-Technologies/IfePortfolio) | Digital-Ninja-Technologies | 0 | 2026-04-08 |
 | [ifes-portfolio](https://github.com/mrdavidfabiyi/ifes-portfolio) | mrdavidfabiyi | 0 | 2026-09-21 |
 | [ifewinz-portfolio](https://github.com/ifeloveosa-ux/ifewinz-portfolio) | ifeloveosa-ux | 0 | 2026-07-03 |
+| [iffah-sayed-portfolio](https://github.com/bilal9897/iffah-sayed-portfolio) | bilal9897 | 0 | 2026-12-24 |
 | [iffat-portfolio](https://github.com/pseduoCoder001/iffat-portfolio) | pseduoCoder001 | 0 | 2026-04-27 |
 | [Iffay_Portfolio](https://github.com/IffayOlaniyi/Iffay_Portfolio) | IffayOlaniyi | 0 | 2026-05-28 |
 | [iffuuu-portfolio](https://github.com/iffuuu/iffuuu-portfolio) | iffuuu | 0 | 2026-11-16 |
@@ -80273,6 +80322,7 @@
 | [ima_portfolio](https://github.com/imaindore/ima_portfolio) | imaindore | 0 | 2026-03-28 |
 | [ima-portfolio](https://github.com/ima-mervin/ima-portfolio) | ima-mervin | 0 | 2026-05-18 |
 | [imaad-portfolio-v1](https://github.com/imaad265/imaad-portfolio-v1) | imaad265 | 0 | 2026-05-14 |
+| [ImaanSyedPortfolio](https://github.com/imaansyed06/ImaanSyedPortfolio) | imaansyed06 | 0 | 2026-12-24 |
 | [imacul77-portfolio](https://github.com/imacul/imacul77-portfolio) | imacul | 0 | 2026-09-10 |
 | [imad-berkani-portfolio](https://github.com/Imadberkani/imad-berkani-portfolio) | Imadberkani | 0 | 2026-04-22 |
 | [imad-hassan-portfolio](https://github.com/imadhassan1235/imad-hassan-portfolio) | imadhassan1235 | 0 | 2026-11-01 |
@@ -84272,6 +84322,7 @@
 | [jahidkhan-portfolio](https://github.com/mzbw24/jahidkhan-portfolio) | mzbw24 | 0 | 2026-11-06 |
 | [jahidul-Islam-portfolio](https://github.com/jahidulislam-debug/jahidul-Islam-portfolio) | jahidulislam-debug | 0 | 2026-11-01 |
 | [jahidul-sqa-portfolio](https://github.com/Jahidultr/jahidul-sqa-portfolio) | Jahidultr | 0 | 2026-04-19 |
+| [jahidulislam-portfolio.github.io](https://github.com/jahidulislam-portfolio/jahidulislam-portfolio.github.io) | jahidulislam-portfolio | 0 | 2026-12-24 |
 | [jahir_portfolio](https://github.com/AnisulHaqueNiloy/jahir_portfolio) | AnisulHaqueNiloy | 0 | 2026-08-09 |
 | [jahir-grand-line-portfolio](https://github.com/jahir01khan/jahir-grand-line-portfolio) | jahir01khan | 0 | 2026-12-20 |
 | [Jahir-Portfolio](https://github.com/jahir826/Jahir-Portfolio) | jahir826 | 0 | 2026-07-22 |
@@ -85016,6 +85067,7 @@
 | [janric-portfolio](https://github.com/Jan-Ric/janric-portfolio) | Jan-Ric | 0 | 2026-10-30 |
 | [janriz-portfolio](https://github.com/realchiizu/janriz-portfolio) | realchiizu | 0 | 2026-03-11 |
 | [janroe-portfolio](https://github.com/janroeryanatienza/janroe-portfolio) | janroeryanatienza | 0 | 2026-09-28 |
+| [Janry-Portfolio](https://github.com/mickeydaga183/Janry-Portfolio) | mickeydaga183 | 0 | 2026-12-24 |
 | [janscabs.dev-Portfolio](https://github.com/arcsine0/janscabs.dev-Portfolio) | arcsine0 | 0 | 2026-10-06 |
 | [jansi-rani-portfolio](https://github.com/SriramJ03/jansi-rani-portfolio) | SriramJ03 | 0 | 2026-10-30 |
 | [JANSON_PORTFOLIO](https://github.com/Anonybingo/JANSON_PORTFOLIO) | Anonybingo | 0 | 2026-11-08 |
@@ -87078,6 +87130,7 @@
 | [Jesinth-Gnanaraj-QA-Portfolio-2026](https://github.com/Jesinth-Gnanaraj/Jesinth-Gnanaraj-QA-Portfolio-2026) | Jesinth-Gnanaraj | 0 | 2026-12-01 |
 | [jesjupyter-portfolio](https://github.com/jes16jupyter/jesjupyter-portfolio) | jes16jupyter | 0 | 2026-05-03 |
 | [jeskia-data-analyst-portfolio](https://github.com/kiajp36-ship-it/jeskia-data-analyst-portfolio) | kiajp36-ship-it | 0 | 2026-09-29 |
+| [Jeslin_Digital_Portfolio](https://github.com/Jeslin-star/Jeslin_Digital_Portfolio) | Jeslin-star | 0 | 2026-12-24 |
 | [Jesly-Lutap-Personal-Portfolio-Website](https://github.com/Jezz255/Jesly-Lutap-Personal-Portfolio-Website) | Jezz255 | 0 | 2026-04-21 |
 | [Jesly-Lutap-Personal-Portfolio-WebsiteF](https://github.com/Jezz255/Jesly-Lutap-Personal-Portfolio-WebsiteF) | Jezz255 | 0 | 2026-04-21 |
 | [jesmer-portfolio](https://github.com/jesbroncano/jesmer-portfolio) | jesbroncano | 0 | 2026-07-21 |
@@ -90878,6 +90931,7 @@
 | [Justin-Portfolio](https://github.com/JustinNThampi/Justin-Portfolio) | JustinNThampi | 0 | 2026-07-26 |
 | [justin-portfolio-2026](https://github.com/justintime8282/justin-portfolio-2026) | justintime8282 | 0 | 2026-03-24 |
 | [justin-portfolio-main](https://github.com/jxiao01/justin-portfolio-main) | jxiao01 | 0 | 2026-03-20 |
+| [justin-portfolioo](https://github.com/Justin-Portfolioo/justin-portfolioo) | Justin-Portfolioo | 0 | 2026-12-24 |
 | [justin-poulido-portfolio](https://github.com/Justinpoulido/justin-poulido-portfolio) | Justinpoulido | 0 | 2026-11-10 |
 | [Justin-Rink-Digital-Portfolio](https://github.com/jrink004/Justin-Rink-Digital-Portfolio) | jrink004 | 0 | 2026-06-02 |
 | [justin-rudolphs-portfolio](https://github.com/Justin-Rudolph/justin-rudolphs-portfolio) | Justin-Rudolph | 0 | 2026-06-01 |
@@ -91889,6 +91943,7 @@
 | [kamana-portfolio](https://github.com/Kamana5812/kamana-portfolio) | Kamana5812 | 0 | 2026-08-01 |
 | [Kamari-s-Portfolio](https://github.com/MariiiFlan/Kamari-s-Portfolio) | MariiiFlan | 0 | 2026-08-06 |
 | [kamarudheen-portfolio](https://github.com/kamarudheenkamzz/kamarudheen-portfolio) | kamarudheenkamzz | 0 | 2026-07-01 |
+| [kamatarya-portfolio06.github.io](https://github.com/kamatarya-portfolio06/kamatarya-portfolio06.github.io) | kamatarya-portfolio06 | 0 | 2026-12-24 |
 | [Kamau-portfolio](https://github.com/Vintoon/Kamau-portfolio) | Vintoon | 0 | 2026-04-21 |
 | [Kamayani_Portfolio](https://github.com/KamayaniR/Kamayani_Portfolio) | KamayaniR | 0 | 2026-06-05 |
 | [kamba-juliet-portfolio](https://github.com/kambajuliet/kamba-juliet-portfolio) | kambajuliet | 0 | 2026-06-11 |
@@ -93249,6 +93304,7 @@
 | [Kavi-Portfolio](https://github.com/Kavitha0691/Kavi-Portfolio) | Kavitha0691 | 0 | 2026-04-20 |
 | [Kavi-portfolio](https://github.com/kavi-eng/Kavi-portfolio) | kavi-eng | 0 | 2026-07-18 |
 | [kavi-raj-portfolio](https://github.com/kaviraj777/kavi-raj-portfolio) | kaviraj777 | 0 | 2026-08-16 |
+| [Kaviarasan-Advance-Portfolio](https://github.com/kaviarasan-genai/Kaviarasan-Advance-Portfolio) | kaviarasan-genai | 0 | 2026-12-24 |
 | [kaviarasu_portfolio](https://github.com/k16022000/kaviarasu_portfolio) | k16022000 | 0 | 2026-07-02 |
 | [Kaviarasu-Portfolio](https://github.com/kaviarasu2004/Kaviarasu-Portfolio) | kaviarasu2004 | 0 | 2026-06-26 |
 | [kaviarasu-portfolio](https://github.com/kaviarasu4/kaviarasu-portfolio) | kaviarasu4 | 0 | 2026-12-23 |
@@ -93476,6 +93532,7 @@
 | [Kaylin-s-Portfolio](https://github.com/K-grea/Kaylin-s-Portfolio) | K-grea | 0 | 2026-07-20 |
 | [kaynat-portfolio](https://github.com/nathver/kaynat-portfolio) | nathver | 0 | 2026-08-01 |
 | [kayode-portfolio](https://github.com/kayodedean12-cell/kayode-portfolio) | kayodedean12-cell | 0 | 2026-03-01 |
+| [kayonga-javis-portfolio](https://github.com/javisunique58/kayonga-javis-portfolio) | javisunique58 | 0 | 2026-12-24 |
 | [Kayoz.Mistry.Portfolio](https://github.com/KayozDMistry/Kayoz.Mistry.Portfolio) | KayozDMistry | 0 | 2026-04-22 |
 | [KayPortfolio](https://github.com/MisterKayCodes/KayPortfolio) | MisterKayCodes | 0 | 2026-11-28 |
 | [kayquirocha-portfolio](https://github.com/Kayqui-Dev/kayquirocha-portfolio) | Kayqui-Dev | 0 | 2026-06-17 |
@@ -94084,6 +94141,7 @@
 | [kenneth-ngugi-portfolio](https://github.com/kenneth95/kenneth-ngugi-portfolio) | kenneth95 | 0 | 2026-08-18 |
 | [Kenneth-Nyangweso-Portfolio-Website](https://github.com/kennethnyangweso/Kenneth-Nyangweso-Portfolio-Website) | kennethnyangweso | 1 | 2026-05-06 |
 | [Kenneth-Pan-Portfolio](https://github.com/kpan37/Kenneth-Pan-Portfolio) | kpan37 | 0 | 2026-04-03 |
+| [kenneth-park-portfolio](https://github.com/Aye-Shun/kenneth-park-portfolio) | Aye-Shun | 0 | 2026-12-24 |
 | [kenneth-photography-portfolio](https://github.com/ACCELKEN33/kenneth-photography-portfolio) | ACCELKEN33 | 0 | 2026-10-11 |
 | [kenneth-portfolio](https://github.com/kenoluanji-dotcom/kenneth-portfolio) | kenoluanji-dotcom | 0 | 2026-04-01 |
 | [Kenneth-portfolio](https://github.com/kennethchinymba/Kenneth-portfolio) | kennethchinymba | 0 | 2026-04-07 |
@@ -97582,6 +97640,7 @@
 | [kunal-patil-new-portfolio](https://github.com/whokunalOG/kunal-patil-new-portfolio) | whokunalOG | 0 | 2026-11-18 |
 | [Kunal-Patil-Portfolio](https://github.com/kunalpatil1730-bit/Kunal-Patil-Portfolio) | kunalpatil1730-bit | 0 | 2026-08-08 |
 | [Kunal-Patil-Portfolio-new](https://github.com/kunalpatil1730-bit/Kunal-Patil-Portfolio-new) | kunalpatil1730-bit | 0 | 2026-08-12 |
+| [kunal-personal-portfolio](https://github.com/kunaltitarmare-ML/kunal-personal-portfolio) | kunaltitarmare-ML | 0 | 2026-12-24 |
 | [kunal-portfolio](https://github.com/Kunal-3004/kunal-portfolio) | Kunal-3004 | 0 | 2026-03-08 |
 | [Kunal-Portfolio](https://github.com/SIDSON3d/Kunal-Portfolio) | SIDSON3d | 0 | 2026-04-05 |
 | [KUNAL-PORTFOLIO](https://github.com/webster26/KUNAL-PORTFOLIO) | webster26 | 0 | 2026-04-05 |
@@ -99755,6 +99814,7 @@
 | [legalops-portfolio](https://github.com/legalops260406/legalops-portfolio) | legalops260406 | 0 | 2026-06-10 |
 | [LegaspiPortfolio](https://github.com/Jervince445/LegaspiPortfolio) | Jervince445 | 0 | 2026-04-28 |
 | [legend-cloud-portfolio](https://github.com/Padmore-Nana-Prempeh/legend-cloud-portfolio) | Padmore-Nana-Prempeh | 0 | 2026-06-25 |
+| [legend-portfolio](https://github.com/LeGeND-asmcmausci/legend-portfolio) | LeGeND-asmcmausci | 0 | 2026-12-24 |
 | [legendary-portfolio](https://github.com/m-sh1m0tan1/legendary-portfolio) | m-sh1m0tan1 | 0 | 2026-03-08 |
 | [LEGENDARY-SUPREME-PORTFOLIO](https://github.com/Dev-moe-kyawaung/LEGENDARY-SUPREME-PORTFOLIO) | Dev-moe-kyawaung | 0 | 2026-07-26 |
 | [legendary-templar-portfolio](https://github.com/legendarytemplar9-boop/legendary-templar-portfolio) | legendarytemplar9-boop | 0 | 2026-07-12 |
@@ -100469,6 +100529,7 @@
 | [LibrarySystemPortfolio](https://github.com/conordelaurell/LibrarySystemPortfolio) | conordelaurell | 0 | 2026-07-05 |
 | [libridata-mysql-portfolio](https://github.com/OtavioTavaresDev/libridata-mysql-portfolio) | OtavioTavaresDev | 0 | 2026-04-07 |
 | [librivo](https://github.com/amc-portfolio/librivo) | amc-portfolio | 0 | 2026-12-02 |
+| [Lic-Agent-Portfolio](https://github.com/adityakr1108/Lic-Agent-Portfolio) | adityakr1108 | 0 | 2026-12-24 |
 | [LIC-Portfolio](https://github.com/Abhinav9193/LIC-Portfolio) | Abhinav9193 | 0 | 2026-07-03 |
 | [lic-portfolio](https://github.com/aniket636/lic-portfolio) | aniket636 | 0 | 2026-07-06 |
 | [Licacio-Portfolio](https://github.com/tanajan/Licacio-Portfolio) | tanajan | 0 | 2026-09-20 |
@@ -100611,6 +100672,7 @@
 | [like-a-film-studio-portfolio](https://github.com/likeabirdtran/like-a-film-studio-portfolio) | likeabirdtran | 0 | 2026-09-18 |
 | [like-Resume-style-Portfolio](https://github.com/Rohit273848/like-Resume-style-Portfolio) | Rohit273848 | 0 | 2026-06-23 |
 | [Likethan-Portfolio](https://github.com/Likethan/Likethan-Portfolio) | Likethan | 0 | 2026-06-17 |
+| [likha_portfolio](https://github.com/imrulhasan101081-svg/likha_portfolio) | imrulhasan101081-svg | 0 | 2026-12-24 |
 | [LikhaParchi-Website-Portfolio](https://github.com/anushpathak424/LikhaParchi-Website-Portfolio) | anushpathak424 | 0 | 2026-07-15 |
 | [Likhi-Portfolio](https://github.com/masumbillah-swe/Likhi-Portfolio) | masumbillah-swe | 0 | 2026-08-13 |
 | [likhil-portfolio](https://github.com/likhil-gowda03/likhil-portfolio) | likhil-gowda03 | 0 | 2026-07-10 |
@@ -106494,6 +106556,7 @@
 | [mapiyeyes-portfolio](https://github.com/silindokuhleL/mapiyeyes-portfolio) | silindokuhleL | 0 | 2026-03-17 |
 | [maple_portfolio](https://github.com/Jojunhyeong/maple_portfolio) | Jojunhyeong | 0 | 2026-03-12 |
 | [Maple-and-Bean-portfolio-](https://github.com/Rebecca0-12/Maple-and-Bean-portfolio-) | Rebecca0-12 | 0 | 2026-07-07 |
+| [maple-booking](https://github.com/oliur-portfolio/maple-booking) | oliur-portfolio | 0 | 2026-12-24 |
 | [Maple-Portfolio](https://github.com/SaberMaple1/Maple-Portfolio) | SaberMaple1 | 0 | 2026-08-14 |
 | [maple-portfolio](https://github.com/pinakin7/maple-portfolio) | pinakin7 | 0 | 2026-10-19 |
 | [Maple-s-Portfolio](https://github.com/SaberMaple1/Maple-s-Portfolio) | SaberMaple1 | 0 | 2026-08-14 |
@@ -108451,6 +108514,7 @@
 | [matthew-li-portfolio](https://github.com/Mattch003/matthew-li-portfolio) | Mattch003 | 0 | 2026-11-08 |
 | [matthew-mercado-interactive-portfolio](https://github.com/Stixels/matthew-mercado-interactive-portfolio) | Stixels | 0 | 2026-10-07 |
 | [matthew-nnamani-portfolio](https://github.com/RaphDeAnalyst/matthew-nnamani-portfolio) | RaphDeAnalyst | 0 | 2026-11-18 |
+| [matthew-oluwajuwon-portfolio](https://github.com/Matthew-Oluwajuwon/matthew-oluwajuwon-portfolio) | Matthew-Oluwajuwon | 0 | 2026-12-24 |
 | [matthew-on-portfolio](https://github.com/matthew-94557/matthew-on-portfolio) | matthew-94557 | 0 | 2026-05-30 |
 | [matthew-paz-portfolio](https://github.com/mattpaznyc/matthew-paz-portfolio) | mattpaznyc | 0 | 2026-04-12 |
 | [matthew-pinsker-portfolio](https://github.com/pinskermatthew/matthew-pinsker-portfolio) | pinskermatthew | 0 | 2026-10-04 |
@@ -111508,6 +111572,7 @@
 | [michael_wassie_portfolio](https://github.com/miki8013/michael_wassie_portfolio) | miki8013 | 0 | 2026-04-11 |
 | [michael--Jackson--portfolio](https://github.com/mjacksonk441-dev/michael--Jackson--portfolio) | mjacksonk441-dev | 0 | 2026-12-14 |
 | [Michael--portfolio](https://github.com/mikeydgenius190-dot/Michael--portfolio) | mikeydgenius190-dot | 0 | 2026-11-22 |
+| [michael-adegboyega-portfolio](https://github.com/Babayega234-dev/michael-adegboyega-portfolio) | Babayega234-dev | 0 | 2026-12-24 |
 | [Michael-Ajibola-Portfolio-Rebuild](https://github.com/Michael-ai470/Michael-Ajibola-Portfolio-Rebuild) | Michael-ai470 | 0 | 2026-12-18 |
 | [michael-arroyo-portfolio](https://github.com/michael-arroyo2/michael-arroyo-portfolio) | michael-arroyo2 | 0 | 2026-06-26 |
 | [michael-asfaw-portfolio](https://github.com/Michaelasfaw/michael-asfaw-portfolio) | Michaelasfaw | 0 | 2026-10-01 |
@@ -111519,6 +111584,7 @@
 | [michael-cebral-portfolio](https://github.com/MCbrallo/michael-cebral-portfolio) | MCbrallo | 0 | 2026-04-02 |
 | [michael-chagas-cybersecurity-portfolio](https://github.com/macaquesilva-alt/michael-chagas-cybersecurity-portfolio) | macaquesilva-alt | 0 | 2026-12-18 |
 | [michael-coker-portfolio](https://github.com/michael-coker-dev/michael-coker-portfolio) | michael-coker-dev | 0 | 2026-11-27 |
+| [michael-dao-portfolio](https://github.com/michaeldao06/michael-dao-portfolio) | michaeldao06 | 0 | 2026-12-24 |
 | [michael-dapaah-portfolio](https://github.com/michaeldapaah/michael-dapaah-portfolio) | michaeldapaah | 0 | 2026-08-09 |
 | [Michael-Dattolo-portfolio](https://github.com/mikedattolo/Michael-Dattolo-portfolio) | mikedattolo | 0 | 2026-03-01 |
 | [Michael-Davis-Portfolio](https://github.com/OneofMike/Michael-Davis-Portfolio) | OneofMike | 0 | 2026-08-26 |
@@ -113823,6 +113889,7 @@
 | [Mo_portfolio](https://github.com/mohamedAbu1/Mo_portfolio) | mohamedAbu1 | 0 | 2026-06-20 |
 | [mo_portfoliooo](https://github.com/mostafaXtech/mo_portfoliooo) | mostafaXtech | 0 | 2026-07-26 |
 | [Mo_Yaser-Portfolio-V3](https://github.com/mostafammy/Mo_Yaser-Portfolio-V3) | mostafammy | 0 | 2026-06-06 |
+| [mo-adeleke-portfolio](https://github.com/Mo200909/mo-adeleke-portfolio) | Mo200909 | 0 | 2026-12-24 |
 | [mo-alnajjar-portfolio](https://github.com/MohdAlabed/mo-alnajjar-portfolio) | MohdAlabed | 0 | 2026-05-30 |
 | [Mo-Amro-Portfolio-UX](https://github.com/NetTracePro/Mo-Amro-Portfolio-UX) | NetTracePro | 0 | 2026-04-13 |
 | [mo-dev-portfolio](https://github.com/codano/mo-dev-portfolio) | codano | 0 | 2026-04-10 |
@@ -114605,6 +114672,7 @@
 | [mohamed-bkirej-portfolio](https://github.com/mhayanihanchi-del/mohamed-bkirej-portfolio) | mhayanihanchi-del | 0 | 2026-05-05 |
 | [mohamed-bouhamidi-portfolio](https://github.com/chezsimo/mohamed-bouhamidi-portfolio) | chezsimo | 0 | 2026-11-03 |
 | [mohamed-boulouiz-portfolio](https://github.com/boulouizsimohamed-tech/mohamed-boulouiz-portfolio) | boulouizsimohamed-tech | 0 | 2026-11-20 |
+| [mohamed-brahim-portfolio](https://github.com/brahimgloulou/mohamed-brahim-portfolio) | brahimgloulou | 0 | 2026-12-24 |
 | [mohamed-channa-portfolio](https://github.com/channa7122/mohamed-channa-portfolio) | channa7122 | 0 | 2026-09-24 |
 | [Mohamed-Daoud-portfolio](https://github.com/mdaoudoda/Mohamed-Daoud-portfolio) | mdaoudoda | 0 | 2026-09-07 |
 | [mohamed-dev-portfolio](https://github.com/mun3azil/mohamed-dev-portfolio) | mun3azil | 0 | 2026-05-07 |
@@ -117633,6 +117701,7 @@
 | [muhammad-abrar-rayhan-portfolio](https://github.com/Muhammadabrarrayhan2/muhammad-abrar-rayhan-portfolio) | Muhammadabrarrayhan2 | 0 | 2026-04-25 |
 | [muhammad-abubakar-portfolio](https://github.com/muhabubakar2297-dot/muhammad-abubakar-portfolio) | muhabubakar2297-dot | 0 | 2026-06-20 |
 | [Muhammad-Abubakar-Rizwan-Portfolio](https://github.com/MuhammadAbubakarRizwan/Muhammad-Abubakar-Rizwan-Portfolio) | MuhammadAbubakarRizwan | 0 | 2026-07-24 |
+| [muhammad-abujheisha-portfolio](https://github.com/muhammad13801/muhammad-abujheisha-portfolio) | muhammad13801 | 0 | 2026-12-24 |
 | [muhammad-adil-portfolio-](https://github.com/muhammadadilk024-ai/muhammad-adil-portfolio-) | muhammadadilk024-ai | 0 | 2026-12-05 |
 | [Muhammad-Adnan-portfolio](https://github.com/Adnankhalid7869/Muhammad-Adnan-portfolio) | Adnankhalid7869 | 0 | 2026-08-15 |
 | [muhammad-affan-portfolio](https://github.com/AffanRavian/muhammad-affan-portfolio) | AffanRavian | 0 | 2026-10-09 |
@@ -119693,6 +119762,7 @@
 | [My_Portfolio_jL](https://github.com/agentfabul/My_Portfolio_jL) | agentfabul | 1 | 2026-06-04 |
 | [My_Portfolio_Kameshwar](https://github.com/kameshwar736/My_Portfolio_Kameshwar) | kameshwar736 | 0 | 2026-08-19 |
 | [My_Portfolio_kashish](https://github.com/kashishmishra21/My_Portfolio_kashish) | kashishmishra21 | 0 | 2026-09-04 |
+| [My_portfolio_Kuseni_Tlotleng](https://github.com/Tlotleng-99/My_portfolio_Kuseni_Tlotleng) | Tlotleng-99 | 0 | 2026-12-24 |
 | [my_portfolio_latest](https://github.com/Anees03100/my_portfolio_latest) | Anees03100 | 0 | 2026-08-07 |
 | [My_Portfolio_Laude_Jasel](https://github.com/laujazz14/My_Portfolio_Laude_Jasel) | laujazz14 | 0 | 2026-09-05 |
 | [my_portfolio_lauraragoni.com](https://github.com/lauryingr/my_portfolio_lauraragoni.com) | lauryingr | 0 | 2026-06-06 |
@@ -121158,6 +121228,7 @@
 | [My-Photography-Portfolio](https://github.com/nagendra2726/My-Photography-Portfolio) | nagendra2726 | 0 | 2026-03-18 |
 | [my-photography-portfolio-v1](https://github.com/Durjoy-06/my-photography-portfolio-v1) | Durjoy-06 | 0 | 2026-07-31 |
 | [my-photography-portfolio.](https://github.com/wwwtotaaltag7-blip/my-photography-portfolio.) | wwwtotaaltag7-blip | 0 | 2026-07-16 |
+| [my-php-laravel-portfolio](https://github.com/EmmanualDev/my-php-laravel-portfolio) | EmmanualDev | 0 | 2026-12-24 |
 | [my-physics-portfolio](https://github.com/huerfei112233-sudo/my-physics-portfolio) | huerfei112233-sudo | 0 | 2026-06-10 |
 | [my-physics-portfolio-2](https://github.com/huerfei112233-sudo/my-physics-portfolio-2) | huerfei112233-sudo | 0 | 2026-06-10 |
 | [my-pixel-portfolio](https://github.com/Legoshi147vn/my-pixel-portfolio) | Legoshi147vn | 0 | 2026-03-20 |
@@ -123093,6 +123164,7 @@
 | [My-Second-Portfolio-](https://github.com/danielekoh97-ctrl/My-Second-Portfolio-) | danielekoh97-ctrl | 0 | 2026-08-04 |
 | [my-second-portfolio-webpage](https://github.com/pelumi-guy/my-second-portfolio-webpage) | pelumi-guy | 0 | 2026-06-21 |
 | [My-Second-Web-Portfolio](https://github.com/nowazisahmad/My-Second-Web-Portfolio) | nowazisahmad | 1 | 2026-07-13 |
+| [My-Second-Website-Portfolio](https://github.com/eyoclementokon-beep/My-Second-Website-Portfolio) | eyoclementokon-beep | 0 | 2026-12-24 |
 | [my-secret-portfolio](https://github.com/shouryap2458d-spec/my-secret-portfolio) | shouryap2458d-spec | 0 | 2026-05-17 |
 | [my-Security-Portfolio](https://github.com/Apenko/my-Security-Portfolio) | Apenko | 0 | 2026-05-23 |
 | [My-Security-Portfolio](https://github.com/mornos25/My-Security-Portfolio) | mornos25 | 0 | 2026-06-13 |
@@ -124516,6 +124588,7 @@
 | [nada-portfolio-backend](https://github.com/NadaS2003/nada-portfolio-backend) | NadaS2003 | 0 | 2026-03-21 |
 | [nada-portfolio-frontend](https://github.com/NadaS2003/nada-portfolio-frontend) | NadaS2003 | 0 | 2026-03-21 |
 | [Nada-s-Portfolio-2026](https://github.com/nadasaaddd/Nada-s-Portfolio-2026) | nadasaaddd | 0 | 2026-07-05 |
+| [Nada-s-Portfolio-2027](https://github.com/nadasaaddd/Nada-s-Portfolio-2027) | nadasaaddd | 0 | 2026-12-24 |
 | [nada-satte-portfolio](https://github.com/Abidix/nada-satte-portfolio) | Abidix | 0 | 2026-10-23 |
 | [Nada-Snoussi-Portfolio--202526090130-](https://github.com/nadasnoussi117-create/Nada-Snoussi-Portfolio--202526090130-) | nadasnoussi117-create | 0 | 2026-06-30 |
 | [Nada-Tayebi-Portfolio](https://github.com/anonymnd/Nada-Tayebi-Portfolio) | anonymnd | 0 | 2026-05-30 |
@@ -125304,6 +125377,7 @@
 | [nandi-portfolio](https://github.com/NSihol-NS/nandi-portfolio) | NSihol-NS | 0 | 2026-07-24 |
 | [Nandi-Portfolio-Website](https://github.com/Nandi288/Nandi-Portfolio-Website) | Nandi288 | 0 | 2026-06-09 |
 | [Nandi-professional-portfolio](https://github.com/nandiphamagalakangqa75-code/Nandi-professional-portfolio) | nandiphamagalakangqa75-code | 0 | 2026-09-10 |
+| [nandikha_portfolio](https://github.com/nxndikhx/nandikha_portfolio) | nxndikhx | 0 | 2026-12-24 |
 | [NandiMsimangaPortfolio](https://github.com/Nandimsimanga/NandiMsimangaPortfolio) | Nandimsimanga | 0 | 2026-06-22 |
 | [nandini_portfolio](https://github.com/Sundar-Eswaran/nandini_portfolio) | Sundar-Eswaran | 0 | 2026-07-25 |
 | [nandini-bhatt-portfolio](https://github.com/Shubh6906/nandini-bhatt-portfolio) | Shubh6906 | 0 | 2026-10-04 |
@@ -125850,6 +125924,7 @@
 | [nathan-portfolio](https://github.com/omarnate1/nathan-portfolio) | omarnate1 | 0 | 2026-02-27 |
 | [Nathan-Portfolio](https://github.com/teddie420/Nathan-Portfolio) | teddie420 | 0 | 2026-02-28 |
 | [Nathan-Portfolio-](https://github.com/Nateit1/Nathan-Portfolio-) | Nateit1 | 0 | 2026-09-10 |
+| [Nathan-Portfolio-Live](https://github.com/epic3201176-cell/Nathan-Portfolio-Live) | epic3201176-cell | 0 | 2026-12-24 |
 | [nathan-portfolio-v1](https://github.com/nate-2411/nathan-portfolio-v1) | nate-2411 | 0 | 2026-05-27 |
 | [nathan-potier-portfolio](https://github.com/nathan-potier/nathan-potier-portfolio) | nathan-potier | 0 | 2026-03-21 |
 | [Nathan-Ricks-Portfolio](https://github.com/Nathan-Ricks/Nathan-Ricks-Portfolio) | Nathan-Ricks | 0 | 2026-07-12 |
@@ -127546,6 +127621,7 @@
 | [New-3D-portfolio](https://github.com/PRishabhKumar/New-3D-portfolio) | PRishabhKumar | 0 | 2026-05-31 |
 | [New-3d-portfolio](https://github.com/arish-27/New-3d-portfolio) | arish-27 | 0 | 2026-08-17 |
 | [NEW-3D-PORTFOLIO](https://github.com/vrtapoc/NEW-3D-PORTFOLIO) | vrtapoc | 0 | 2026-09-11 |
+| [New-7venPoint-Portfolio-](https://github.com/7venpoint/New-7venPoint-Portfolio-) | 7venpoint | 0 | 2026-12-24 |
 | [New-Addition_Portfolio](https://github.com/ItsPeaches/New-Addition_Portfolio) | ItsPeaches | 0 | 2026-08-13 |
 | [New-Advanced-E-portfolio](https://github.com/Hwk-FES97/New-Advanced-E-portfolio) | Hwk-FES97 | 0 | 2026-04-13 |
 | [new-ai-portfolio](https://github.com/MgHtetMyatAung/new-ai-portfolio) | MgHtetMyatAung | 0 | 2026-04-29 |
@@ -128461,6 +128537,7 @@
 | [NFI-Portfolio-Market-Intelligence-Dashboard](https://github.com/jcleskow-jlre/NFI-Portfolio-Market-Intelligence-Dashboard) | jcleskow-jlre | 0 | 2026-05-29 |
 | [nfkprod-portfolio](https://github.com/nfkprod/nfkprod-portfolio) | nfkprod | 0 | 2026-03-04 |
 | [NFL-Analytics-Portfolio](https://github.com/Tvijayakumar01/NFL-Analytics-Portfolio) | Tvijayakumar01 | 0 | 2026-08-20 |
+| [NFL-Analytics-Portfolio-](https://github.com/adrianm07076-debug/NFL-Analytics-Portfolio-) | adrianm07076-debug | 0 | 2026-12-24 |
 | [nfl-moneyball-portfolio-site](https://github.com/h00nce-boop/nfl-moneyball-portfolio-site) | h00nce-boop | 0 | 2026-06-01 |
 | [nflx_portfolio](https://github.com/rikinptl/nflx_portfolio) | rikinptl | 0 | 2026-08-08 |
 | [NformiLeo-Portfolio](https://github.com/LaurelleJinelle/NformiLeo-Portfolio) | LaurelleJinelle | 0 | 2026-09-26 |
@@ -134552,6 +134629,7 @@
 | [Osana.Dev-Portfolio](https://github.com/LesterOsana18/Osana.Dev-Portfolio) | LesterOsana18 | 0 | 2026-08-16 |
 | [osanai-portfolio](https://github.com/osanai1004/osanai-portfolio) | osanai1004 | 0 | 2026-08-05 |
 | [OsaPortfolio](https://github.com/sosaagbontaen/OsaPortfolio) | sosaagbontaen | 1 | 2026-10-01 |
+| [osaretin-portfolio](https://github.com/oswills101/osaretin-portfolio) | oswills101 | 0 | 2026-12-24 |
 | [osaro-portfolio](https://github.com/Soloskid/osaro-portfolio) | Soloskid | 0 | 2026-08-09 |
 | [osarodev-portfolio](https://github.com/osaroDEV/osarodev-portfolio) | osaroDEV | 0 | 2026-04-29 |
 | [osaroh-portfolio](https://github.com/OsarohEkhoragbon/osaroh-portfolio) | OsarohEkhoragbon | 0 | 2026-03-01 |
@@ -135447,6 +135525,7 @@
 | [palpasa-portfolio](https://github.com/palpasa20png/palpasa-portfolio) | palpasa20png | 0 | 2026-10-04 |
 | [palpatel-portfolio](https://github.com/palpatel30/palpatel-portfolio) | palpatel30 | 0 | 2026-04-24 |
 | [PalPathakPortfolio](https://github.com/PalDPathak404/PalPathakPortfolio) | PalDPathak404 | 0 | 2026-04-18 |
+| [Palraj-Portfolio](https://github.com/Palraj18/Palraj-Portfolio) | Palraj18 | 0 | 2026-12-24 |
 | [PalsPortfolio](https://github.com/palakgupta5412/PalsPortfolio) | palakgupta5412 | 0 | 2026-09-04 |
 | [paltu-paira-portfolio](https://github.com/paltu-pairaofficial/paltu-paira-portfolio) | paltu-pairaofficial | 0 | 2026-10-03 |
 | [palun_personal_portfolio_html](https://github.com/devrezaul84/palun_personal_portfolio_html) | devrezaul84 | 0 | 2026-10-24 |
@@ -142133,6 +142212,7 @@
 | [portfolio_ashu](https://github.com/Ashu8810/portfolio_ashu) | Ashu8810 | 0 | 2026-04-20 |
 | [Portfolio_ashutosh](https://github.com/AshutoshYadav510/Portfolio_ashutosh) | AshutoshYadav510 | 0 | 2026-04-25 |
 | [portfolio_Ashutosh](https://github.com/AshXtreme/portfolio_Ashutosh) | AshXtreme | 0 | 2026-08-05 |
+| [portfolio_ashutosh](https://github.com/Ashutoshe4678/portfolio_ashutosh) | Ashutoshe4678 | 0 | 2026-12-24 |
 | [Portfolio_Ashutosh_mali](https://github.com/AshutoshMali-27/Portfolio_Ashutosh_mali) | AshutoshMali-27 | 0 | 2026-03-22 |
 | [portfolio_ashwet](https://github.com/Ashwet167-co/portfolio_ashwet) | Ashwet167-co | 0 | 2026-07-12 |
 | [portfolio_Ashwin](https://github.com/ASHWIN2605-S/portfolio_Ashwin) | ASHWIN2605-S | 0 | 2026-03-23 |
@@ -142272,6 +142352,7 @@
 | [portfolio_ayman](https://github.com/AymanKrish/portfolio_ayman) | AymanKrish | 0 | 2026-09-15 |
 | [portfolio_aymane](https://github.com/aymane-xman/portfolio_aymane) | aymane-xman | 0 | 2026-04-23 |
 | [portfolio_aymane-](https://github.com/aymanebouchbih/portfolio_aymane-) | aymanebouchbih | 0 | 2026-05-22 |
+| [portfolio_aymane-bouchbih](https://github.com/aymanebouchbih/portfolio_aymane-bouchbih) | aymanebouchbih | 0 | 2026-12-24 |
 | [Portfolio_aymar](https://github.com/Gaetan05/Portfolio_aymar) | Gaetan05 | 0 | 2026-09-27 |
 | [portfolio_aymard](https://github.com/aymardino/portfolio_aymard) | aymardino | 0 | 2026-10-13 |
 | [portfolio_aymeric](https://github.com/Ricaym/portfolio_aymeric) | Ricaym | 0 | 2026-05-18 |
@@ -143692,6 +143773,7 @@
 | [PORTFOLIO_EmmaTech](https://github.com/emmanuelkairos1-bit/PORTFOLIO_EmmaTech) | emmanuelkairos1-bit | 0 | 2026-11-01 |
 | [portfolio_emon_bhai](https://github.com/atiq67/portfolio_emon_bhai) | atiq67 | 0 | 2026-06-05 |
 | [Portfolio_EMON_VAI](https://github.com/Shahinurhasans/Portfolio_EMON_VAI) | Shahinurhasans | 0 | 2026-09-19 |
+| [Portfolio_EmPahn](https://github.com/EmPahn1/Portfolio_EmPahn) | EmPahn1 | 0 | 2026-12-24 |
 | [portfolio_empresarial](https://github.com/c4eri23/portfolio_empresarial) | c4eri23 | 0 | 2026-08-25 |
 | [Portfolio_EN](https://github.com/goldenbutter/Portfolio_EN) | goldenbutter | 0 | 2026-02-28 |
 | [Portfolio_En](https://github.com/VidalObando/Portfolio_En) | VidalObando | 0 | 2026-04-12 |
@@ -145375,6 +145457,7 @@
 | [Portfolio_Larissa-Dias](https://github.com/LarissaDias-Barbosa/Portfolio_Larissa-Dias) | LarissaDias-Barbosa | 0 | 2026-04-29 |
 | [portfolio_LarissaFDSilva](https://github.com/LarissaFDSilva/portfolio_LarissaFDSilva) | LarissaFDSilva | 0 | 2026-04-27 |
 | [portfolio_Lass](https://github.com/LassCissoko/portfolio_Lass) | LassCissoko | 0 | 2026-06-20 |
+| [portfolio_last](https://github.com/mertaliclk/portfolio_last) | mertaliclk | 0 | 2026-12-24 |
 | [portfolio_last_version](https://github.com/AbdoulDiouf2/portfolio_last_version) | AbdoulDiouf2 | 0 | 2026-03-24 |
 | [Portfolio_Last-Of-Penguin-Survivor](https://github.com/sihuop0823/Portfolio_Last-Of-Penguin-Survivor) | sihuop0823 | 0 | 2026-04-20 |
 | [Portfolio_lastest](https://github.com/Firstqus/Portfolio_lastest) | Firstqus | 1 | 2026-04-07 |
@@ -152070,6 +152153,7 @@
 | [portfolio-Abdillah-Toihiri-Mohamed](https://github.com/Fayzdine/portfolio-Abdillah-Toihiri-Mohamed) | Fayzdine | 0 | 2026-04-20 |
 | [portfolio-abdirashiid-husein](https://github.com/engrashka7-sudo/portfolio-abdirashiid-husein) | engrashka7-sudo | 0 | 2026-09-21 |
 | [portfolio-abdleh](https://github.com/abdellahkhattara14-svg/portfolio-abdleh) | abdellahkhattara14-svg | 0 | 2026-03-07 |
+| [portfolio-abdou-aziz-ndong](https://github.com/shesocial01-star/portfolio-abdou-aziz-ndong) | shesocial01-star | 0 | 2026-12-24 |
 | [Portfolio-Abdou-Ka](https://github.com/Leroipeulh2021/Portfolio-Abdou-Ka) | Leroipeulh2021 | 0 | 2026-04-11 |
 | [portfolio-abdouaziz](https://github.com/dabakh27/portfolio-abdouaziz) | dabakh27 | 0 | 2026-05-11 |
 | [portfolio-abdoul](https://github.com/ishimwabdoulkarim-max/portfolio-abdoul) | ishimwabdoulkarim-max | 0 | 2026-06-12 |
@@ -152627,6 +152711,7 @@
 | [portfolio-agostino-2026](https://github.com/AgostinoToriello/portfolio-agostino-2026) | AgostinoToriello | 0 | 2026-08-20 |
 | [portfolio-agosto-2026](https://github.com/soanares99/portfolio-agosto-2026) | soanares99 | 0 | 2026-08-12 |
 | [portfolio-agrabio](https://github.com/LeahAgrabio/portfolio-agrabio) | LeahAgrabio | 0 | 2026-07-04 |
+| [portfolio-agrarias-emanuel](https://github.com/emanuelssantana/portfolio-agrarias-emanuel) | emanuelssantana | 0 | 2026-12-24 |
 | [portfolio-agro](https://github.com/MatPizzolo/portfolio-agro) | MatPizzolo | 0 | 2026-08-11 |
 | [portfolio-agroceres-app](https://github.com/AgroceresBinova/portfolio-agroceres-app) | AgroceresBinova | 0 | 2026-11-30 |
 | [portfolio-agua](https://github.com/leonardogaertner/portfolio-agua) | leonardogaertner | 0 | 2026-03-04 |
@@ -156624,6 +156709,7 @@
 | [Portfolio-Canvas](https://github.com/balajithangallapally/Portfolio-Canvas) | balajithangallapally | 0 | 2026-05-15 |
 | [portfolio-canvas-plugin](https://github.com/lieuwe89/portfolio-canvas-plugin) | lieuwe89 | 0 | 2026-04-02 |
 | [portfolio-capacity-sequencing-planner](https://github.com/policani/portfolio-capacity-sequencing-planner) | policani | 3 | 2026-06-08 |
+| [portfolio-capacity-simulator](https://github.com/Langohr23/portfolio-capacity-simulator) | Langohr23 | 0 | 2026-12-24 |
 | [portfolio-capgemini](https://github.com/oceanepistol14/portfolio-capgemini) | oceanepistol14 | 0 | 2026-04-27 |
 | [Portfolio-CAPM-Optimization](https://github.com/MRCMCN/Portfolio-CAPM-Optimization) | MRCMCN | 0 | 2026-08-04 |
 | [portfolio-cappella-riccardo](https://github.com/CappellaRiccardo/portfolio-cappella-riccardo) | CappellaRiccardo | 0 | 2026-06-07 |
@@ -158026,6 +158112,7 @@
 | [PORTFOLIO-CURSOR](https://github.com/aaronnmr/PORTFOLIO-CURSOR) | aaronnmr | 0 | 2026-04-06 |
 | [portfolio-cursor-theme](https://github.com/AAschidamini/portfolio-cursor-theme) | AAschidamini | 0 | 2026-07-18 |
 | [portfolio-curve-fitting](https://github.com/MrPibe-Arpi/portfolio-curve-fitting) | MrPibe-Arpi | 0 | 2026-08-18 |
+| [portfolio-curves](https://github.com/InchanterX/portfolio-curves) | InchanterX | 2 | 2026-12-24 |
 | [portfolio-cust](https://github.com/Ritika2484/portfolio-cust) | Ritika2484 | 0 | 2026-08-23 |
 | [portfolio-custom](https://github.com/LempereurTom/portfolio-custom) | LempereurTom | 0 | 2026-05-20 |
 | [Portfolio-customer](https://github.com/Methexx/Portfolio-customer) | Methexx | 0 | 2026-07-08 |
@@ -160072,6 +160159,7 @@
 | [PORTFOLIO-Edodwaja-](https://github.com/narukullapavan1996-alt/PORTFOLIO-Edodwaja-) | narukullapavan1996-alt | 0 | 2026-04-20 |
 | [portfolio-edrivvoll](https://github.com/edrivvoll/portfolio-edrivvoll) | edrivvoll | 0 | 2026-06-07 |
 | [portfolio-eds](https://github.com/raviprashanth22035/portfolio-eds) | raviprashanth22035 | 0 | 2026-11-04 |
+| [Portfolio-Edson](https://github.com/abnerbolandim/Portfolio-Edson) | abnerbolandim | 0 | 2026-12-24 |
 | [portfolio-edson-moura](https://github.com/DmouraJunior/portfolio-edson-moura) | DmouraJunior | 0 | 2026-11-10 |
 | [portfolio-edu](https://github.com/Veeratnj/portfolio-edu) | Veeratnj | 0 | 2026-08-07 |
 | [portfolio-eduarda](https://github.com/eduarda-luiza-miranda/portfolio-eduarda) | eduarda-luiza-miranda | 0 | 2026-06-01 |
@@ -163619,6 +163707,7 @@
 | [portfolio-hotel-cancellation-prediction](https://github.com/bruno-lima98/portfolio-hotel-cancellation-prediction) | bruno-lima98 | 0 | 2026-09-26 |
 | [portfolio-hotel-event-inquiry](https://github.com/moazamijaz-ops/portfolio-hotel-event-inquiry) | moazamijaz-ops | 0 | 2026-04-09 |
 | [portfolio-hotmart](https://github.com/Sant-Carlos/portfolio-hotmart) | Sant-Carlos | 0 | 2026-10-29 |
+| [portfolio-houandaogo-mohamed-lamine](https://github.com/madess66-design/portfolio-houandaogo-mohamed-lamine) | madess66-design | 0 | 2026-12-24 |
 | [portfolio-houda](https://github.com/houdafaid-dev/portfolio-houda) | houdafaid-dev | 0 | 2026-09-02 |
 | [portfolio-hounmenou](https://github.com/hounmenoutobi11-hub/portfolio-hounmenou) | hounmenoutobi11-hub | 0 | 2026-08-20 |
 | [portfolio-house](https://github.com/pranitaurlam/portfolio-house) | pranitaurlam | 0 | 2026-06-06 |
@@ -164311,6 +164400,7 @@
 | [portfolio-int](https://github.com/Aaliya-F05/portfolio-int) | Aaliya-F05 | 0 | 2026-06-30 |
 | [Portfolio-INT2](https://github.com/MaxaA-int/Portfolio-INT2) | MaxaA-int | 0 | 2026-05-14 |
 | [Portfolio-Intake-and-Optimization-Agent](https://github.com/mroselli2/Portfolio-Intake-and-Optimization-Agent) | mroselli2 | 0 | 2026-06-24 |
+| [portfolio-intake-form-template](https://github.com/jare20895/portfolio-intake-form-template) | jare20895 | 0 | 2026-12-24 |
 | [portfolio-intake-readiness-triage-system](https://github.com/policani/portfolio-intake-readiness-triage-system) | policani | 3 | 2026-06-02 |
 | [Portfolio-IntegraDev](https://github.com/pilitazzz793/Portfolio-IntegraDev) | pilitazzz793 | 0 | 2026-10-21 |
 | [portfolio-integrado](https://github.com/leoolivramos/portfolio-integrado) | leoolivramos | 1 | 2026-10-07 |
@@ -166223,6 +166313,7 @@
 | [portfolio-kwork](https://github.com/GorecGrand/portfolio-kwork) | GorecGrand | 0 | 2026-08-15 |
 | [Portfolio-ky](https://github.com/kyla-uz/Portfolio-ky) | kyla-uz | 0 | 2026-04-29 |
 | [portfolio-ky](https://github.com/KokiYamanaka/portfolio-ky) | KokiYamanaka | 0 | 2026-10-07 |
+| [Portfolio-KY](https://github.com/KurboKY/Portfolio-KY) | KurboKY | 0 | 2026-12-24 |
 | [portfolio-ky-thuat-so-Nguyen-Tuan-Hiep](https://github.com/hiepcc234-arch/portfolio-ky-thuat-so-Nguyen-Tuan-Hiep) | hiepcc234-arch | 0 | 2026-06-07 |
 | [Portfolio-kyc-compliance](https://github.com/Querenteixeira/Portfolio-kyc-compliance) | Querenteixeira | 0 | 2026-08-03 |
 | [Portfolio-Kyklina-Irina](https://github.com/Kyklina-Irina/Portfolio-Kyklina-Irina) | Kyklina-Irina | 0 | 2026-08-24 |
@@ -173501,6 +173592,7 @@
 | [Portfolio-prototype-](https://github.com/sheawilson1/Portfolio-prototype-) | sheawilson1 | 0 | 2026-03-05 |
 | [portfolio-prototype-](https://github.com/FreemanLuka/portfolio-prototype-) | FreemanLuka | 0 | 2026-06-04 |
 | [portfolio-prototype-1](https://github.com/Ramaalerksusi/portfolio-prototype-1) | Ramaalerksusi | 0 | 2026-05-22 |
+| [Portfolio-prototype-1](https://github.com/Mad-iii/Portfolio-prototype-1) | Mad-iii | 0 | 2026-12-24 |
 | [portfolio-prototype-2026](https://github.com/ninohaegglund/portfolio-prototype-2026) | ninohaegglund | 0 | 2026-03-21 |
 | [Portfolio-prototype-Demo](https://github.com/maheruf/Portfolio-prototype-Demo) | maheruf | 0 | 2026-08-11 |
 | [Portfolio-prototypeDemo](https://github.com/Jkaa81/Portfolio-prototypeDemo) | Jkaa81 | 0 | 2026-04-16 |
@@ -174723,6 +174815,7 @@
 | [portfolio-responsive-mobile-dekstop](https://github.com/saealfian/portfolio-responsive-mobile-dekstop) | saealfian | 0 | 2026-03-02 |
 | [Portfolio-Responsive-Pertama](https://github.com/ilhamramadhanicode/Portfolio-Responsive-Pertama) | ilhamramadhanicode | 0 | 2026-10-16 |
 | [portfolio-responsive-shecodes-week4](https://github.com/Naruf/portfolio-responsive-shecodes-week4) | Naruf | 0 | 2026-07-06 |
+| [portfolio-responsiveness-2](https://github.com/somtodavidchiebuka/portfolio-responsiveness-2) | somtodavidchiebuka | 0 | 2026-12-24 |
 | [Portfolio-Responsivo](https://github.com/moloch66/Portfolio-Responsivo) | moloch66 | 0 | 2026-03-25 |
 | [Portfolio-Responsivo1](https://github.com/moloch66/Portfolio-Responsivo1) | moloch66 | 0 | 2026-03-25 |
 | [portfolio-respository](https://github.com/suddis/portfolio-respository) | suddis | 0 | 2026-07-26 |
@@ -174968,6 +175061,7 @@
 | [Portfolio-risk](https://github.com/augustusdexterous/Portfolio-risk) | augustusdexterous | 0 | 2026-11-12 |
 | [Portfolio-Risk-Advisor_RL-ENV](https://github.com/SaiPavankumar22/Portfolio-Risk-Advisor_RL-ENV) | SaiPavankumar22 | 0 | 2026-04-08 |
 | [portfolio-risk-agent](https://github.com/czh9919/portfolio-risk-agent) | czh9919 | 0 | 2026-05-27 |
+| [portfolio-risk-agents](https://github.com/somosule/portfolio-risk-agents) | somosule | 0 | 2026-12-24 |
 | [Portfolio-Risk-Alert-System](https://github.com/PuttaAnudeep/Portfolio-Risk-Alert-System) | PuttaAnudeep | 0 | 2026-05-23 |
 | [portfolio-risk-allocation](https://github.com/bettuzzim/portfolio-risk-allocation) | bettuzzim | 0 | 2026-08-22 |
 | [Portfolio-Risk-Analyser](https://github.com/smaranreddy2006-prog/Portfolio-Risk-Analyser) | smaranreddy2006-prog | 0 | 2026-03-07 |
@@ -180293,6 +180387,7 @@
 | [Portfolio-Valentin-Sznitowski](https://github.com/sznitowski/Portfolio-Valentin-Sznitowski) | sznitowski | 0 | 2026-11-01 |
 | [Portfolio-Valentin-Virzi](https://github.com/valenvirzi/Portfolio-Valentin-Virzi) | valenvirzi | 1 | 2026-12-23 |
 | [portfolio-valentina](https://github.com/mirodriguez96/portfolio-valentina) | mirodriguez96 | 0 | 2026-05-24 |
+| [Portfolio-Valentina-Bruno](https://github.com/ValuBruno/Portfolio-Valentina-Bruno) | ValuBruno | 0 | 2026-12-24 |
 | [Portfolio-Valentina-Rotondaro](https://github.com/valentinarotondaro/Portfolio-Valentina-Rotondaro) | valentinarotondaro | 0 | 2026-04-24 |
 | [portfolio-valentine](https://github.com/preauxvalentinepro/portfolio-valentine) | preauxvalentinepro | 0 | 2026-09-23 |
 | [Portfolio-Valentino-Giungi](https://github.com/valengiungi/Portfolio-Valentino-Giungi) | valengiungi | 0 | 2026-04-30 |
@@ -182123,6 +182218,7 @@
 | [portfolio-website-public](https://github.com/nduwal437/portfolio-website-public) | nduwal437 | 0 | 2026-05-02 |
 | [portfolio-website-Public](https://github.com/Hamzakhann383/portfolio-website-Public) | Hamzakhann383 | 0 | 2026-07-05 |
 | [portfolio-website-pushkar](https://github.com/bhushankorg/portfolio-website-pushkar) | bhushankorg | 0 | 2026-04-10 |
+| [portfolio-website-qoss](https://github.com/owlCoder/portfolio-website-qoss) | owlCoder | 0 | 2026-12-24 |
 | [portfolio-website-rags](https://github.com/shashankchakrawarty98/portfolio-website-rags) | shashankchakrawarty98 | 0 | 2026-04-08 |
 | [Portfolio-website-Rakib](https://github.com/rakibsocial143/Portfolio-website-Rakib) | rakibsocial143 | 0 | 2026-07-08 |
 | [Portfolio-Website-Ramanidas-Abeseg](https://github.com/abesegR/Portfolio-Website-Ramanidas-Abeseg) | abesegR | 0 | 2026-05-11 |
@@ -182338,6 +182434,7 @@
 | [portfolio-website-week2](https://github.com/tanushreekaranth-cell/portfolio-website-week2) | tanushreekaranth-cell | 0 | 2026-08-25 |
 | [Portfolio-Website-Week3](https://github.com/AswinCodie/Portfolio-Website-Week3) | AswinCodie | 0 | 2026-06-06 |
 | [portfolio-website-whelzasuncion](https://github.com/whelzasuncion404-del/portfolio-website-whelzasuncion) | whelzasuncion404-del | 0 | 2026-07-05 |
+| [Portfolio-Website-Winter-2026](https://github.com/solfitzgerald/Portfolio-Website-Winter-2026) | solfitzgerald | 0 | 2026-12-24 |
 | [Portfolio-Website-WIP-](https://github.com/Xanxan101/Portfolio-Website-WIP-) | Xanxan101 | 0 | 2026-08-13 |
 | [portfolio-website-with-adds](https://github.com/MuhammadShazilShafique2026/portfolio-website-with-adds) | MuhammadShazilShafique2026 | 0 | 2026-08-21 |
 | [portfolio-website-with-admin-dashboard](https://github.com/djiwoluhuradinugroho/portfolio-website-with-admin-dashboard) | djiwoluhuradinugroho | 0 | 2026-04-20 |
@@ -183497,6 +183594,7 @@
 | [portfolio.artistique.HYOKO](https://github.com/HyokoStar/portfolio.artistique.HYOKO) | HyokoStar | 0 | 2026-04-14 |
 | [Portfolio.arvind](https://github.com/Arvind14ya/Portfolio.arvind) | Arvind14ya | 0 | 2026-05-25 |
 | [PORTfolio.Aryan-Ingle](https://github.com/Aryan-Ingle/PORTfolio.Aryan-Ingle) | Aryan-Ingle | 0 | 2026-07-18 |
+| [portfolio.as](https://github.com/breadpakodaaa/portfolio.as) | breadpakodaaa | 0 | 2026-12-24 |
 | [portfolio.asencio](https://github.com/daniela010606/portfolio.asencio) | daniela010606 | 0 | 2026-04-27 |
 | [Portfolio.Ash](https://github.com/Aashu69/Portfolio.Ash) | Aashu69 | 0 | 2026-04-15 |
 | [Portfolio.Ashi](https://github.com/iet27ashi/Portfolio.Ashi) | iet27ashi | 0 | 2026-03-28 |
@@ -184297,6 +184395,7 @@
 | [portfolio.wordpress](https://github.com/fathima-shaba/portfolio.wordpress) | fathima-shaba | 0 | 2026-06-29 |
 | [portfolio.x](https://github.com/JiteshYadavvvvv/portfolio.x) | JiteshYadavvvvv | 0 | 2026-06-17 |
 | [portfolio.xaostech.io](https://github.com/XAOSTECH/portfolio.xaostech.io) | XAOSTECH | 0 | 2026-03-05 |
+| [portfolio.xd](https://github.com/riakgupta/portfolio.xd) | riakgupta | 0 | 2026-12-24 |
 | [portfolio.xpppavlou](https://github.com/xpppavlou-hash/portfolio.xpppavlou) | xpppavlou-hash | 0 | 2026-03-13 |
 | [portfolio.yaseen](https://github.com/hexetraonline/portfolio.yaseen) | hexetraonline | 0 | 2026-10-17 |
 | [portfolio.yashchalke](https://github.com/yaashchalke75/portfolio.yashchalke) | yaashchalke75 | 0 | 2026-03-01 |
@@ -186342,6 +186441,7 @@
 | [PortfolioDataScience](https://github.com/daianeaxr/PortfolioDataScience) | daianeaxr | 0 | 2026-06-06 |
 | [portfoliodatascience](https://github.com/AbhayPrabhakar4100/portfoliodatascience) | AbhayPrabhakar4100 | 0 | 2026-08-18 |
 | [portfoliodatasus](https://github.com/RafaelLiu10/portfoliodatasus) | RafaelLiu10 | 0 | 2026-03-07 |
+| [PortfolioDataVisualizations](https://github.com/justin-olson/PortfolioDataVisualizations) | justin-olson | 0 | 2026-12-24 |
 | [portfoliodathali](https://github.com/thaligrf-del/portfoliodathali) | thaligrf-del | 0 | 2026-06-08 |
 | [portfolioDaudi](https://github.com/Daudicode12/portfolioDaudi) | Daudicode12 | 1 | 2026-04-22 |
 | [portfoliodavi](https://github.com/hernanes20/portfoliodavi) | hernanes20 | 0 | 2026-06-20 |
@@ -186575,6 +186675,7 @@
 | [portfoliodogs](https://github.com/sirachat1999/portfoliodogs) | sirachat1999 | 0 | 2026-04-07 |
 | [PortfolioDois](https://github.com/raiilino/PortfolioDois) | raiilino | 0 | 2026-07-06 |
 | [Portfoliodomain](https://github.com/manisha834/Portfoliodomain) | manisha834 | 0 | 2026-07-07 |
+| [portfoliodomarcola](https://github.com/luizmarcoliino/portfoliodomarcola) | luizmarcoliino | 0 | 2026-12-24 |
 | [portfoliodomeuamor2](https://github.com/99Caique99/portfoliodomeuamor2) | 99Caique99 | 0 | 2026-04-08 |
 | [PortfolioDona](https://github.com/donatellafederico/PortfolioDona) | donatellafederico | 0 | 2026-04-19 |
 | [PortfolioDonatella](https://github.com/donatellafederico/PortfolioDonatella) | donatellafederico | 0 | 2026-04-13 |
@@ -190546,6 +190647,7 @@
 | [PortfolioThomasHenry.github.io](https://github.com/will123t/PortfolioThomasHenry.github.io) | will123t | 0 | 2026-05-18 |
 | [PortfolioThomasramos](https://github.com/Thomasramos02/PortfolioThomasramos) | Thomasramos02 | 0 | 2026-04-05 |
 | [portfoliothr33](https://github.com/Asulll-edan/portfoliothr33) | Asulll-edan | 0 | 2026-08-07 |
+| [PortfolioThree](https://github.com/mbachrat/PortfolioThree) | mbachrat | 0 | 2026-12-24 |
 | [portfolioThreeJS](https://github.com/globalGLEX/portfolioThreeJS) | globalGLEX | 0 | 2026-05-03 |
 | [PortfolioThreeJs](https://github.com/NimrahQ/PortfolioThreeJs) | NimrahQ | 0 | 2026-07-08 |
 | [PortFolioThreeJS](https://github.com/manojR-code/PortFolioThreeJS) | manojR-code | 0 | 2026-12-06 |
@@ -191423,6 +191525,7 @@
 | [PortfolioX-project](https://github.com/ibrahim963-654/PortfolioX-project) | ibrahim963-654 | 0 | 2026-07-04 |
 | [PortfolioX-Smarat-Portfolio-Builder](https://github.com/anandgit399/PortfolioX-Smarat-Portfolio-Builder) | anandgit399 | 0 | 2026-05-23 |
 | [portfoliox2](https://github.com/undersolved/portfoliox2) | undersolved | 0 | 2026-09-02 |
+| [PortfolioX2](https://github.com/PritamXDesign/PortfolioX2) | PritamXDesign | 0 | 2026-12-24 |
 | [Portfoliox9](https://github.com/Painx9/Portfoliox9) | Painx9 | 0 | 2026-08-25 |
 | [PortfolioXab](https://github.com/Rudakov-Vadim/PortfolioXab) | Rudakov-Vadim | 0 | 2026-11-13 |
 | [PortfolioxArsal](https://github.com/NotArsal/PortfolioxArsal) | NotArsal | 0 | 2026-08-07 |
@@ -193383,6 +193486,7 @@
 | [prdv251-portfolio-mbu](https://github.com/Mmbu1987/prdv251-portfolio-mbu) | Mmbu1987 | 0 | 2026-10-15 |
 | [prdv251-portfolio-smileezze](https://github.com/smileezze/prdv251-portfolio-smileezze) | smileezze | 0 | 2026-03-03 |
 | [prdv251-portfolio-Utlwang](https://github.com/uutlwang-arch/prdv251-portfolio-Utlwang) | uutlwang-arch | 0 | 2026-09-16 |
+| [prdv251-portfolio-victor](https://github.com/vwaweru657-blip/prdv251-portfolio-victor) | vwaweru657-blip | 0 | 2026-12-24 |
 | [prdv251-portfolio-wendy2](https://github.com/smileezze/prdv251-portfolio-wendy2) | smileezze | 0 | 2026-02-27 |
 | [prdv251-portfolio-wendy3](https://github.com/smileezze/prdv251-portfolio-wendy3) | smileezze | 0 | 2026-02-27 |
 | [prdv251-portfolio-ZONI-course](https://github.com/theoracleofcrypto/prdv251-portfolio-ZONI-course) | theoracleofcrypto | 0 | 2026-11-14 |
@@ -198178,6 +198282,7 @@
 | [Quitong-Hean-Portfolio](https://github.com/I7Hyuse/Quitong-Hean-Portfolio) | I7Hyuse | 0 | 2026-03-23 |
 | [quivery-portfolio](https://github.com/qvyra/quivery-portfolio) | qvyra | 0 | 2026-10-23 |
 | [quixote-portfolio](https://github.com/AeternaGate/quixote-portfolio) | AeternaGate | 0 | 2026-09-01 |
+| [quiy-portfolio](https://github.com/Quiy-kq/quiy-portfolio) | Quiy-kq | 0 | 2026-12-24 |
 | [Quiz_BSIT31E3_Pantaleon_Christopher_ModernPortfolio](https://github.com/Chant-prog/Quiz_BSIT31E3_Pantaleon_Christopher_ModernPortfolio) | Chant-prog | 0 | 2026-09-26 |
 | [Quiz-1-Portfolio](https://github.com/Kez723Cudia/Quiz-1-Portfolio) | Kez723Cudia | 0 | 2026-06-28 |
 | [Quiz-2-Portfolio](https://github.com/026027Thomas/Quiz-2-Portfolio) | 026027Thomas | 0 | 2026-07-08 |
@@ -198795,6 +198900,7 @@
 | [RadhikaPortfolio](https://github.com/pjoh82324-prog/RadhikaPortfolio) | pjoh82324-prog | 0 | 2026-07-26 |
 | [Radhikasv-Portfolio-](https://github.com/Radhikasv01/Radhikasv-Portfolio-) | Radhikasv01 | 0 | 2026-03-20 |
 | [radhouan-portfolio](https://github.com/BirajGtm/radhouan-portfolio) | BirajGtm | 0 | 2026-03-29 |
+| [radi-portfolio](https://github.com/ahmedmohammedradi-lang/radi-portfolio) | ahmedmohammedradi-lang | 0 | 2026-12-24 |
 | [radia-mahbub-portfolio](https://github.com/radiamahbub/radia-mahbub-portfolio) | radiamahbub | 0 | 2026-12-06 |
 | [radia-perlman-portfolio](https://github.com/khushi25560-alt/radia-perlman-portfolio) | khushi25560-alt | 0 | 2026-08-22 |
 | [radiance_portfolio](https://github.com/Tahir-DA-DS/radiance_portfolio) | Tahir-DA-DS | 0 | 2026-10-04 |
@@ -199750,6 +199856,7 @@
 | [Rajaram_mohan_portfolio](https://github.com/Mohan790/Rajaram_mohan_portfolio) | Mohan790 | 0 | 2026-08-23 |
 | [rajaram-portfolio](https://github.com/Rajaram2113/rajaram-portfolio) | Rajaram2113 | 0 | 2026-06-24 |
 | [Rajaram-s-portfolio](https://github.com/lavudyaraja/Rajaram-s-portfolio) | lavudyaraja | 0 | 2026-03-12 |
+| [rajaraman-portfolio](https://github.com/rajaraman04/rajaraman-portfolio) | rajaraman04 | 0 | 2026-12-24 |
 | [rajareddy-portfolio](https://github.com/Huthashan-Reddy/rajareddy-portfolio) | Huthashan-Reddy | 0 | 2026-04-18 |
 | [Rajarshi-rpg-portfolio](https://github.com/Rajarshi-labs/Rajarshi-rpg-portfolio) | Rajarshi-labs | 0 | 2026-03-24 |
 | [Rajarshi-s-Portfolio](https://github.com/therajarshichakraborty/Rajarshi-s-Portfolio) | therajarshichakraborty | 0 | 2026-04-11 |
@@ -200884,6 +200991,7 @@
 | [rashed-portfolio](https://github.com/Utsho909/rashed-portfolio) | Utsho909 | 0 | 2026-04-05 |
 | [rashed-Portfolio](https://github.com/rashed89338/rashed-Portfolio) | rashed89338 | 0 | 2026-06-07 |
 | [Rashed-portfolio](https://github.com/MazenMazika/Rashed-portfolio) | MazenMazika | 0 | 2026-06-17 |
+| [Rashed-Portfolio](https://github.com/0x0rashed/Rashed-Portfolio) | 0x0rashed | 0 | 2026-12-24 |
 | [Rashed-pro-portfolio](https://github.com/adriftrashed/Rashed-pro-portfolio) | adriftrashed | 0 | 2026-06-02 |
 | [Rashedat-Portfolio](https://github.com/Rasheedatj/Rashedat-Portfolio) | Rasheedatj | 0 | 2026-04-05 |
 | [rashedPortfolio](https://github.com/rashedraed04/rashedPortfolio) | rashedraed04 | 0 | 2026-10-28 |
@@ -200919,6 +201027,7 @@
 | [Rashid-portfolio](https://github.com/rishad20r/Rashid-portfolio) | rishad20r | 0 | 2026-02-28 |
 | [rashid-portfolio](https://github.com/rashid-flutter/rashid-portfolio) | rashid-flutter | 0 | 2026-05-14 |
 | [Rashid-Portfolio](https://github.com/RashidKhan-dev/Rashid-Portfolio) | RashidKhan-dev | 0 | 2026-08-18 |
+| [rashid-portfolio-2](https://github.com/rashidsaeed504/rashid-portfolio-2) | rashidsaeed504 | 0 | 2026-12-24 |
 | [Rashida-s-Portfolio](https://github.com/RashidaNiamat/Rashida-s-Portfolio) | RashidaNiamat | 0 | 2026-05-17 |
 | [rashidalghafri-portfolio](https://github.com/rworldx/rashidalghafri-portfolio) | rworldx | 0 | 2026-06-12 |
 | [rashidul_islam_portfolio](https://github.com/rashidulislamg71/rashidul_islam_portfolio) | rashidulislamg71 | 0 | 2026-05-05 |
@@ -206132,6 +206241,7 @@
 | [roderick-ren-portfolio](https://github.com/RoderickRen1/roderick-ren-portfolio) | RoderickRen1 | 0 | 2026-07-26 |
 | [roderjuandev-portfolio](https://github.com/JuanRoderDev/roderjuandev-portfolio) | JuanRoderDev | 0 | 2026-09-19 |
 | [Rodgers-E-Portfolio](https://github.com/CrayBaws/Rodgers-E-Portfolio) | CrayBaws | 0 | 2026-04-16 |
+| [rodgers-kiprop-portfolio-](https://github.com/rodgersruto89-gif/rodgers-kiprop-portfolio-) | rodgersruto89-gif | 0 | 2026-12-24 |
 | [rodgers-richard-portfolio](https://github.com/Rodgers-33/rodgers-richard-portfolio) | Rodgers-33 | 0 | 2026-12-12 |
 | [rodham-kinya-portfolio](https://github.com/Akura-L/rodham-kinya-portfolio) | Akura-L | 0 | 2026-10-02 |
 | [rodian-gaitan-data-analytics-portfolio](https://github.com/PSStudent01/rodian-gaitan-data-analytics-portfolio) | PSStudent01 | 0 | 2026-11-09 |
@@ -207888,6 +207998,7 @@
 | [rusheel-portfolio](https://github.com/rusheel080703/rusheel-portfolio) | rusheel080703 | 1 | 2026-03-01 |
 | [Rusheel-portfolio](https://github.com/Rusheel0910/Rusheel-portfolio) | Rusheel0910 | 0 | 2026-03-23 |
 | [rushendra-nuthi-portfolio](https://github.com/RushendraNuthi/rushendra-nuthi-portfolio) | RushendraNuthi | 0 | 2026-06-26 |
+| [rushflex-portfolio](https://github.com/rushflex/rushflex-portfolio) | rushflex | 0 | 2026-12-24 |
 | [rushhemant-portfolio](https://github.com/rushhemant/rushhemant-portfolio) | rushhemant | 0 | 2026-08-22 |
 | [Rushi_digraskar_portfolio](https://github.com/rushifox71-bit/Rushi_digraskar_portfolio) | rushifox71-bit | 0 | 2026-10-22 |
 | [Rushi_Portfolio](https://github.com/rushipatil328/Rushi_Portfolio) | rushipatil328 | 0 | 2026-11-29 |
@@ -208660,6 +208771,7 @@
 | [saazid-portfolio](https://github.com/saazid/saazid-portfolio) | saazid | 0 | 2026-03-03 |
 | [sab-portfolio](https://github.com/sabrina-here/sab-portfolio) | sabrina-here | 0 | 2026-08-21 |
 | [SAB-Portfolio](https://github.com/sab-digital-solutions/SAB-Portfolio) | sab-digital-solutions | 0 | 2026-09-28 |
+| [Saba_anjum_portfolio](https://github.com/sabaanjum03/Saba_anjum_portfolio) | sabaanjum03 | 0 | 2026-12-24 |
 | [Saba_Portfolio](https://github.com/sabaArbaz/Saba_Portfolio) | sabaArbaz | 0 | 2026-03-27 |
 | [saba-bibi-portfolio](https://github.com/sababibi22811/saba-bibi-portfolio) | sababibi22811 | 0 | 2026-11-25 |
 | [saba-data-analytics-portfolio](https://github.com/SabaFS/saba-data-analytics-portfolio) | SabaFS | 0 | 2026-07-14 |
@@ -208948,6 +209060,7 @@
 | [Sachintha-portfolio](https://github.com/SachinthaDeshan-source/Sachintha-portfolio) | SachinthaDeshan-source | 0 | 2026-03-27 |
 | [sachintha-portfolio](https://github.com/SachinthaRanasinghe/sachintha-portfolio) | SachinthaRanasinghe | 0 | 2026-10-02 |
 | [sachinthahasaranga-portfolio](https://github.com/sachinthahasaranga/sachinthahasaranga-portfolio) | sachinthahasaranga | 0 | 2026-03-02 |
+| [sachinthax-portfolio](https://github.com/SachinthaX/sachinthax-portfolio) | SachinthaX | 0 | 2026-12-24 |
 | [sachipatel-my-portfolio-](https://github.com/sachipatel2085/sachipatel-my-portfolio-) | sachipatel2085 | 0 | 2026-12-04 |
 | [SachiPrasad-portfolio](https://github.com/SachiPrasad/SachiPrasad-portfolio) | SachiPrasad | 0 | 2026-07-09 |
 | [Sachit_Portfolio](https://github.com/Sachit-281206/Sachit_Portfolio) | Sachit-281206 | 0 | 2026-09-08 |
@@ -209189,6 +209302,7 @@
 | [Safe-Log-In-Portfolio](https://github.com/bengunur/Safe-Log-In-Portfolio) | bengunur | 0 | 2026-06-13 |
 | [Safe-n-Save-Portfolio-2.0](https://github.com/Md-Arman-Hossain-007/Safe-n-Save-Portfolio-2.0) | Md-Arman-Hossain-007 | 0 | 2026-06-05 |
 | [safe-portfolio](https://github.com/safesoft-srl/safe-portfolio) | safesoft-srl | 0 | 2026-03-25 |
+| [SafeBank-Portfolio](https://github.com/RynhardtCyber/SafeBank-Portfolio) | RynhardtCyber | 0 | 2026-12-24 |
 | [SafeDriver-Portfolio](https://github.com/RensithUdara/SafeDriver-Portfolio) | RensithUdara | 0 | 2026-06-27 |
 | [SafeDriving-Portfolio](https://github.com/StuffbyNoel/SafeDriving-Portfolio) | StuffbyNoel | 0 | 2026-11-19 |
 | [safeek-portfolio](https://github.com/mohamedsafeek7879/safeek-portfolio) | mohamedsafeek7879 | 0 | 2026-11-21 |
@@ -209416,6 +209530,7 @@
 | [sahala-portfolio](https://github.com/sahalaf04-stack/sahala-portfolio) | sahalaf04-stack | 0 | 2026-08-14 |
 | [sahalshad-portfolio](https://github.com/sahalshaad/sahalshad-portfolio) | sahalshaad | 0 | 2026-04-29 |
 | [sahan_geesara_portfolio](https://github.com/sahangeesara/sahan_geesara_portfolio) | sahangeesara | 4 | 2026-03-09 |
+| [sahan_portfolio](https://github.com/Betafit/sahan_portfolio) | Betafit | 0 | 2026-12-24 |
 | [sahan-cinematic-portfolio](https://github.com/sahanb2005/sahan-cinematic-portfolio) | sahanb2005 | 0 | 2026-10-28 |
 | [Sahan-Lakshan-PortFolio-New](https://github.com/SahanLakshan100/Sahan-Lakshan-PortFolio-New) | SahanLakshan100 | 0 | 2026-09-24 |
 | [Sahan-Portfolio](https://github.com/SahanMedhawa/Sahan-Portfolio) | SahanMedhawa | 0 | 2026-05-07 |
@@ -209451,6 +209566,7 @@
 | [Sahar-Portfolio](https://github.com/Sahar1001/Sahar-Portfolio) | Sahar1001 | 0 | 2026-07-23 |
 | [saharA-Portfolio](https://github.com/Sahar-AbdulQdir/saharA-Portfolio) | Sahar-AbdulQdir | 0 | 2026-03-08 |
 | [SahaRa-s-Portfolio](https://github.com/saha-ra-code/SahaRa-s-Portfolio) | saha-ra-code | 0 | 2026-07-09 |
+| [saharat-portfolio](https://github.com/olympus-xi/saharat-portfolio) | olympus-xi | 1 | 2026-12-24 |
 | [SaharBhojani-Portfolio](https://github.com/saharBhojani/SaharBhojani-Portfolio) | saharBhojani | 0 | 2026-08-31 |
 | [sahariar-portfolio](https://github.com/Shahriar385/sahariar-portfolio) | Shahriar385 | 0 | 2026-03-09 |
 | [sahariarkabir-portfolio](https://github.com/kabir31416/sahariarkabir-portfolio) | kabir31416 | 0 | 2026-06-28 |
@@ -211020,6 +211136,7 @@
 | [SamadK-Exec-TPM-Portfolio](https://github.com/samadkhan4u/SamadK-Exec-TPM-Portfolio) | samadkhan4u | 0 | 2026-12-16 |
 | [samado-portfolio](https://github.com/samado2/samado-portfolio) | samado2 | 0 | 2026-11-12 |
 | [Samadrita-Roy-Portfolio](https://github.com/SamadritaR/Samadrita-Roy-Portfolio) | SamadritaR | 0 | 2026-04-06 |
+| [samagra-portfolio](https://github.com/Samagra-Mishra/samagra-portfolio) | Samagra-Mishra | 0 | 2026-12-24 |
 | [samah-portfolio](https://github.com/samahsalhi48-cloud/samah-portfolio) | samahsalhi48-cloud | 0 | 2026-02-28 |
 | [Samah-Portfolio](https://github.com/samah21moh-boop/Samah-Portfolio) | samah21moh-boop | 0 | 2026-03-07 |
 | [Samahithan-Portfolio](https://github.com/KrishnaananthamSamahithan/Samahithan-Portfolio) | KrishnaananthamSamahithan | 0 | 2026-06-26 |
@@ -212916,6 +213033,7 @@
 | [SAP-MM-Portfolio](https://github.com/GaikwadeMAHESH/SAP-MM-Portfolio) | GaikwadeMAHESH | 0 | 2026-08-20 |
 | [SAP-MM-SD-Supply-Chain-Portfolio](https://github.com/girishmv-sap/SAP-MM-SD-Supply-Chain-Portfolio) | girishmv-sap | 0 | 2026-12-09 |
 | [SAP-PM-Maintenance-Portfolio](https://github.com/Rihem10/SAP-PM-Maintenance-Portfolio) | Rihem10 | 0 | 2026-12-20 |
+| [sap-pm-maintenance-portfolio](https://github.com/Rihem10/sap-pm-maintenance-portfolio) | Rihem10 | 0 | 2026-12-24 |
 | [sap-portfolio](https://github.com/sanjanareddy17/sap-portfolio) | sanjanareddy17 | 0 | 2026-05-01 |
 | [sap-portfolio_v4](https://github.com/SahanTissera/sap-portfolio_v4) | SahanTissera | 0 | 2026-08-01 |
 | [SAP-Portfolio-](https://github.com/maithenkumar/SAP-Portfolio-) | maithenkumar | 0 | 2026-08-13 |
@@ -214157,6 +214275,7 @@
 | [SAWS_portfolio](https://github.com/VISHWABUNNY/SAWS_portfolio) | VISHWABUNNY | 0 | 2026-05-23 |
 | [sawsan-portfolio](https://github.com/OmarDardery/sawsan-portfolio) | OmarDardery | 0 | 2026-07-30 |
 | [Sawyer-Portfolio](https://github.com/NOTAM-bobk/Sawyer-Portfolio) | NOTAM-bobk | 0 | 2026-06-14 |
+| [SawyerRooneyPortfolio](https://github.com/sawyerrooney/SawyerRooneyPortfolio) | sawyerrooney | 0 | 2026-12-24 |
 | [SawyersPortfolioDjango](https://github.com/MacIntyre-22/SawyersPortfolioDjango) | MacIntyre-22 | 0 | 2026-05-05 |
 | [saxi-griglani-portfolio](https://github.com/joshanpithava204-ai/saxi-griglani-portfolio) | joshanpithava204-ai | 0 | 2026-06-14 |
 | [saxion-portfolio](https://github.com/wilubberman-lgtm/saxion-portfolio) | wilubberman-lgtm | 0 | 2026-06-30 |
@@ -218036,6 +218155,7 @@
 | [sheenacorea-portfolio](https://github.com/loumissy16/sheenacorea-portfolio) | loumissy16 | 0 | 2026-09-25 |
 | [sheenam-kalra-portfolio](https://github.com/siddh2803-ryu/sheenam-kalra-portfolio) | siddh2803-ryu | 0 | 2026-03-24 |
 | [sheenam-portfolio](https://github.com/saniya-ch/sheenam-portfolio) | saniya-ch | 0 | 2026-08-08 |
+| [sheenaPortfolio](https://github.com/maysheena1103/sheenaPortfolio) | maysheena1103 | 0 | 2026-12-24 |
 | [sheenley_portfolio](https://github.com/sheenleyheart-svg/sheenley_portfolio) | sheenleyheart-svg | 0 | 2026-04-01 |
 | [Sheens-aipm-portfolio](https://github.com/SheenaAy/Sheens-aipm-portfolio) | SheenaAy | 0 | 2026-08-02 |
 | [sheep-portfolio-view](https://github.com/yungz-lyo/sheep-portfolio-view) | yungz-lyo | 0 | 2026-10-08 |
@@ -219699,6 +219819,7 @@
 | [shrinkage-hrp-portfolio](https://github.com/Charukhesh/shrinkage-hrp-portfolio) | Charukhesh | 0 | 2026-08-14 |
 | [ShrinkhlaVermaQALead_Portfolio](https://github.com/shrink123/ShrinkhlaVermaQALead_Portfolio) | shrink123 | 0 | 2026-07-25 |
 | [shripaad-portfolio](https://github.com/kodurishripaad/shripaad-portfolio) | kodurishripaad | 0 | 2026-07-23 |
+| [ShripaadPortfolio](https://github.com/shripaad1707/ShripaadPortfolio) | shripaad1707 | 0 | 2026-12-24 |
 | [shripal_mehare_portfolio](https://github.com/shripalmehare/shripal_mehare_portfolio) | shripalmehare | 0 | 2026-08-28 |
 | [shriraj-portfolio](https://github.com/kazuma761/shriraj-portfolio) | kazuma761 | 0 | 2026-12-24 |
 | [shriraksha-portfolio](https://github.com/shrirakshascs24-alt/shriraksha-portfolio) | shrirakshascs24-alt | 0 | 2026-02-28 |
@@ -224470,6 +224591,7 @@
 | [SPAs-PortfolioPlartform-](https://github.com/Barbie-2008/SPAs-PortfolioPlartform-) | Barbie-2008 | 0 | 2026-07-29 |
 | [spat-portfolio](https://github.com/arunahc2024-oss/spat-portfolio) | arunahc2024-oss | 0 | 2026-04-30 |
 | [spatel-portfolio](https://github.com/patel97spatel/spatel-portfolio) | patel97spatel | 0 | 2026-11-11 |
+| [spatial-academic-portfolio-](https://github.com/vedantdchaudhari/spatial-academic-portfolio-) | vedantdchaudhari | 0 | 2026-12-24 |
 | [Spatial-Analysis-Portfolio](https://github.com/Oladipupo-Elegbede/Spatial-Analysis-Portfolio) | Oladipupo-Elegbede | 0 | 2026-05-21 |
 | [spatial-equipment-management](https://github.com/Nattanon-Portfolio/spatial-equipment-management) | Nattanon-Portfolio | 0 | 2026-08-18 |
 | [spatial-planning-portfolio](https://github.com/AKwan-id/spatial-planning-portfolio) | AKwan-id | 0 | 2026-08-24 |
@@ -231737,6 +231859,7 @@
 | [Tanmay-portfolio](https://github.com/Tanmayjadhav2529/Tanmay-portfolio) | Tanmayjadhav2529 | 0 | 2026-04-03 |
 | [tanmay-Portfolio](https://github.com/Tanmaay06/tanmay-Portfolio) | Tanmaay06 | 0 | 2026-12-06 |
 | [tanmay-portfolio-](https://github.com/tanmaykanse763/tanmay-portfolio-) | tanmaykanse763 | 0 | 2026-05-02 |
+| [Tanmay-Portfolio-](https://github.com/Tanmay91491/Tanmay-Portfolio-) | Tanmay91491 | 0 | 2026-12-24 |
 | [Tanmay-portfolio-react](https://github.com/tanmaydevrani/Tanmay-portfolio-react) | tanmaydevrani | 0 | 2026-05-29 |
 | [tanmay-r-portfolio](https://github.com/TanmayRh/tanmay-r-portfolio) | TanmayRh | 0 | 2026-04-17 |
 | [tanmay-s-portfolio](https://github.com/tanmaymbt25-cloud/tanmay-s-portfolio) | tanmaymbt25-cloud | 0 | 2026-04-17 |
@@ -231840,6 +231963,7 @@
 | [Tanushka_Srivastava_Portfolio](https://github.com/TanushkaSrivastava/Tanushka_Srivastava_Portfolio) | TanushkaSrivastava | 0 | 2026-03-20 |
 | [tanushka-portfolio](https://github.com/tanushkashrivastavabusinesss-a11y/tanushka-portfolio) | tanushkashrivastavabusinesss-a11y | 0 | 2026-07-26 |
 | [Tanushka-portfolio](https://github.com/tanushkashrivastavabusinesss-a11y/Tanushka-portfolio) | tanushkashrivastavabusinesss-a11y | 0 | 2026-07-27 |
+| [Tanushkas-portfolio](https://github.com/kamletanushka-cloud/Tanushkas-portfolio) | kamletanushka-cloud | 0 | 2026-12-24 |
 | [tanushPortfolio](https://github.com/tanushbhootra576/tanushPortfolio) | tanushbhootra576 | 0 | 2026-03-07 |
 | [tanushree_portfolio](https://github.com/Tanushree28/tanushree_portfolio) | Tanushree28 | 0 | 2026-03-16 |
 | [Tanushree_Portfolio](https://github.com/tanushreed72/Tanushree_Portfolio) | tanushreed72 | 0 | 2026-04-05 |
@@ -232093,6 +232217,7 @@
 | [tarkhanova-writer-portfolio](https://github.com/EkTarkhanova/tarkhanova-writer-portfolio) | EkTarkhanova | 0 | 2026-03-16 |
 | [tarmuji-portfolio](https://github.com/tarmujigit/tarmuji-portfolio) | tarmujigit | 0 | 2026-10-07 |
 | [tarneem-portfolio](https://github.com/tarneemshaker/tarneem-portfolio) | tarneemshaker | 0 | 2026-09-23 |
+| [Tarneet-Singh-UGC-Portfolio](https://github.com/gstilts/Tarneet-Singh-UGC-Portfolio) | gstilts | 0 | 2026-12-24 |
 | [tarnished_portfolio](https://github.com/Mad2501clicker/tarnished_portfolio) | Mad2501clicker | 0 | 2026-07-02 |
 | [taro-portfolio](https://github.com/taro-portfolio/taro-portfolio) | taro-portfolio | 0 | 2026-07-27 |
 | [Taron_Badalyan_portfolio-website](https://github.com/TaR1Devvv/Taron_Badalyan_portfolio-website) | TaR1Devvv | 0 | 2026-08-06 |
@@ -237182,6 +237307,7 @@
 | [trigun-portfolio](https://github.com/chikkutrigun-collab/trigun-portfolio) | chikkutrigun-collab | 0 | 2026-11-27 |
 | [triin-portfolio](https://github.com/haraldsuurorg/triin-portfolio) | haraldsuurorg | 0 | 2026-03-06 |
 | [Trijal-Portfolio](https://github.com/trijalpgunaseelan/Trijal-Portfolio) | trijalpgunaseelan | 0 | 2026-10-07 |
+| [trilhacare-portfolio](https://github.com/souzaeulucas/trilhacare-portfolio) | souzaeulucas | 1 | 2026-12-24 |
 | [trilochan-portfolio](https://github.com/Lochan4/trilochan-portfolio) | Lochan4 | 0 | 2026-06-12 |
 | [Trilogix-Portfolio](https://github.com/Priyanshujoshi007/Trilogix-Portfolio) | Priyanshujoshi007 | 0 | 2026-05-30 |
 | [trilok-portfolio](https://github.com/Trilok65/trilok-portfolio) | Trilok65 | 0 | 2026-10-18 |
@@ -238920,6 +239046,7 @@
 | [umra-portfolio](https://github.com/umra0963/umra-portfolio) | umra0963 | 0 | 2026-08-16 |
 | [Umud-Huseynov-Portfolio](https://github.com/umud-678/Umud-Huseynov-Portfolio) | umud-678 | 0 | 2026-03-21 |
 | [umut-ozen-portfolio](https://github.com/uumutozen/umut-ozen-portfolio) | uumutozen | 0 | 2026-05-02 |
+| [umut-portfolio](https://github.com/umutceyrann/umut-portfolio) | umutceyrann | 0 | 2026-12-24 |
 | [umutcanfirat-portfolio](https://github.com/umtcnfrt/umutcanfirat-portfolio) | umtcnfrt | 0 | 2026-08-23 |
 | [umutcanyener-portfolio](https://github.com/UCYENER/umutcanyener-portfolio) | UCYENER | 0 | 2026-03-23 |
 | [UmutCingisiz-portfolio](https://github.com/UmutCingisiz/UmutCingisiz-portfolio) | UmutCingisiz | 0 | 2026-07-21 |
@@ -239708,6 +239835,7 @@
 | [utkarsh-bali-portfolio](https://github.com/baliutkarsh2/utkarsh-bali-portfolio) | baliutkarsh2 | 0 | 2026-07-28 |
 | [utkarsh-cloud-portfolio](https://github.com/utkarshsingh1102/utkarsh-cloud-portfolio) | utkarshsingh1102 | 0 | 2026-03-15 |
 | [utkarsh-dev-portfolio](https://github.com/09utkarsh01/utkarsh-dev-portfolio) | 09utkarsh01 | 0 | 2026-03-13 |
+| [Utkarsh-Gupta--Portfolio](https://github.com/u2508/Utkarsh-Gupta--Portfolio) | u2508 | 0 | 2026-12-24 |
 | [Utkarsh-Jain_Portfolio.](https://github.com/JainUtkarsh18/Utkarsh-Jain_Portfolio.) | JainUtkarsh18 | 0 | 2026-05-01 |
 | [utkarsh-kala-portfolio](https://github.com/utkarsh-kala-portfolio/utkarsh-kala-portfolio) | utkarsh-kala-portfolio | 0 | 2026-06-20 |
 | [utkarsh-kushwaha-portfolio](https://github.com/utkarshkushwaha159/utkarsh-kushwaha-portfolio) | utkarshkushwaha159 | 0 | 2026-10-31 |
@@ -240761,6 +240889,7 @@
 | [Vanosdall_Portfolio](https://github.com/dvanosdall/Vanosdall_Portfolio) | dvanosdall | 0 | 2026-12-08 |
 | [Vanox_Portfolio](https://github.com/vanox-for-push/Vanox_Portfolio) | vanox-for-push | 0 | 2026-08-07 |
 | [vanphutin-portfolio](https://github.com/vanphutin/vanphutin-portfolio) | vanphutin | 0 | 2026-07-01 |
+| [vanpics-portfolio](https://github.com/Vancis5/vanpics-portfolio) | Vancis5 | 0 | 2026-12-24 |
 | [vanraj_portfolio](https://github.com/Vanrajsinh0011/vanraj_portfolio) | Vanrajsinh0011 | 0 | 2026-05-16 |
 | [vanraj-portfolio](https://github.com/vanraj21/vanraj-portfolio) | vanraj21 | 0 | 2026-07-17 |
 | [Vanraj-portfolio1](https://github.com/Vanraj2005/Vanraj-portfolio1) | Vanraj2005 | 0 | 2026-09-16 |
@@ -242770,6 +242899,7 @@
 | [vijay_portfolio](https://github.com/Vijay123v/vijay_portfolio) | Vijay123v | 0 | 2026-05-19 |
 | [Vijay_Portfolio_Website](https://github.com/vihaan-vijay/Vijay_Portfolio_Website) | vihaan-vijay | 0 | 2026-07-10 |
 | [Vijay_Suresh_Portfolio](https://github.com/VS-32/Vijay_Suresh_Portfolio) | VS-32 | 0 | 2026-06-15 |
+| [Vijay---Portfolio](https://github.com/VIJAYSUBRAMANIKANDAN/Vijay---Portfolio) | VIJAYSUBRAMANIKANDAN | 0 | 2026-12-24 |
 | [vijay-ai-portfolio](https://github.com/choudharyVJ/vijay-ai-portfolio) | choudharyVJ | 1 | 2026-05-20 |
 | [vijay-anand-portfolio](https://github.com/va3142986-star/vijay-anand-portfolio) | va3142986-star | 0 | 2026-04-19 |
 | [vijay-arora-portfolio](https://github.com/Vijay-Arora/vijay-arora-portfolio) | Vijay-Arora | 0 | 2026-04-12 |
@@ -242792,6 +242922,7 @@
 | [vijay-portfolio-site](https://github.com/vijay-chada/vijay-portfolio-site) | vijay-chada | 0 | 2026-10-14 |
 | [vijay-portfolio-temp](https://github.com/github-deep/vijay-portfolio-temp) | github-deep | 0 | 2026-03-11 |
 | [vijay-portfolio-v2](https://github.com/VijaaY17/vijay-portfolio-v2) | VijaaY17 | 0 | 2026-10-30 |
+| [Vijay-portfolio-website](https://github.com/VIJAYSUBRAMANIKANDAN/Vijay-portfolio-website) | VIJAYSUBRAMANIKANDAN | 0 | 2026-12-24 |
 | [vijay-portfolio122](https://github.com/vijayharikumar2709-debug/vijay-portfolio122) | vijayharikumar2709-debug | 0 | 2026-05-15 |
 | [vijay-rawat-portfolio](https://github.com/vjyrawat/vijay-rawat-portfolio) | vjyrawat | 0 | 2026-06-18 |
 | [vijay-rodrigues-portfolio](https://github.com/VijayRodrigues/vijay-rodrigues-portfolio) | VijayRodrigues | 0 | 2026-06-17 |
@@ -243279,6 +243410,7 @@
 | [vincenzo-gallo-portfolio](https://github.com/vinsblack/vincenzo-gallo-portfolio) | vinsblack | 0 | 2026-07-25 |
 | [vincenzo-grimaldi-portfolio](https://github.com/iceccarelli/vincenzo-grimaldi-portfolio) | iceccarelli | 0 | 2026-03-07 |
 | [Vincenzo-portfolio](https://github.com/Dvizee/Vincenzo-portfolio) | Dvizee | 0 | 2026-04-02 |
+| [Vincenzo-s-Portfolio](https://github.com/Claudio-Santoro/Vincenzo-s-Portfolio) | Claudio-Santoro | 0 | 2026-12-24 |
 | [vincePortfolio](https://github.com/vincee08/vincePortfolio) | vincee08 | 0 | 2026-05-05 |
 | [VincePortfolio](https://github.com/vinzz-yy/VincePortfolio) | vinzz-yy | 0 | 2026-09-04 |
 | [vincera-portfolio](https://github.com/Chegemwa/vincera-portfolio) | Chegemwa | 0 | 2026-04-19 |
@@ -243308,6 +243440,7 @@
 | [Vineet-s_Portfolio.github.io](https://github.com/vikaur1111/Vineet-s_Portfolio.github.io) | vikaur1111 | 0 | 2026-09-04 |
 | [Vineet-s-Portfolio](https://github.com/vineetweb-ui/Vineet-s-Portfolio) | vineetweb-ui | 0 | 2026-03-07 |
 | [vineet-singh-portfolio](https://github.com/vineetsingh0809/vineet-singh-portfolio) | vineetsingh0809 | 0 | 2026-04-18 |
+| [vineet-yadav-data-analyst-portfolio](https://github.com/vineetyadav2284-afk/vineet-yadav-data-analyst-portfolio) | vineetyadav2284-afk | 0 | 2026-12-24 |
 | [Vineeth_portfolio](https://github.com/vineethpradeep/Vineeth_portfolio) | vineethpradeep | 0 | 2026-10-14 |
 | [Vineeth_Portfolio](https://github.com/Vineethgi2/Vineeth_Portfolio) | Vineethgi2 | 0 | 2026-12-19 |
 | [Vineeth-fitness-portfolio](https://github.com/Vineethvn/Vineeth-fitness-portfolio) | Vineethvn | 0 | 2026-06-15 |
@@ -252156,6 +252289,7 @@
 | [ZakPortfolio](https://github.com/Zakaria-Ham/ZakPortfolio) | Zakaria-Ham | 0 | 2026-04-26 |
 | [zakria-portfolio](https://github.com/Zakria-CS/zakria-portfolio) | Zakria-CS | 0 | 2026-08-10 |
 | [zaks-portfolio](https://github.com/YairNaftali/zaks-portfolio) | YairNaftali | 0 | 2026-03-04 |
+| [Zaks-Portfolio](https://github.com/Knudsonzak/Zaks-Portfolio) | Knudsonzak | 0 | 2026-12-24 |
 | [zakson-portfolio](https://github.com/Razak002/zakson-portfolio) | Razak002 | 1 | 2026-03-15 |
 | [ZakTheAnalystPortfolio](https://github.com/ZakTheAnalyst/ZakTheAnalystPortfolio) | ZakTheAnalyst | 0 | 2026-11-16 |
 | [zakvan-kk-portfolio](https://github.com/zakvanzakvan86-dev/zakvan-kk-portfolio) | zakvanzakvan86-dev | 0 | 2026-09-05 |
